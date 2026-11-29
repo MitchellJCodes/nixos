@@ -62,7 +62,7 @@
       rhythmbox
       qalculate-gtk
       imv
-      gparted
+      gnome-disk-utility
       audacity
       signal-desktop
       mousam
