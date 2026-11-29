@@ -1,7 +1,7 @@
 { ... }:
 
 {
-  fileSystems."/home/mitch/Storage" = {
+  fileSystems."/home/mitch/Extra" = {
     device = "/dev/disk/by-uuid/84c14256-1335-4ad1-8063-248dd8493164";
     fsType = "btrfs";
 
