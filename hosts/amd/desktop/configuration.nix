@@ -35,7 +35,7 @@
     # Host specific
     ./modules/system/networking.nix
     ./modules/system/boot.nix
-    ./modules/system/storage.nix
+    # ./modules/system/storage.nix
     ./hardware-configuration.nix
   ];
 
