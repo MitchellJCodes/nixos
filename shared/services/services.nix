@@ -15,8 +15,13 @@
     webInterface = true;
   };
 
+  # File system handling
+  services.gvfs.enable = true;
+  services.udisks2.enable = true;
+
   # GNOME services used by desktop applications
   services.gnome.gnome-keyring.enable = true;
+  services.dconf.enable = true;
 
   # AppImage
   programs.appimage = {

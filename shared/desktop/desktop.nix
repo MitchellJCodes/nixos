@@ -23,10 +23,6 @@
     variant = "";
   };
 
-  # Desktop integration
-  services.gvfs.enable = true;
-  programs.dconf.enable = true;
-
   # Environment variables
   environment.sessionVariables = {
     QT_QPA_PLATFORMTHEME = "qt6ct";
