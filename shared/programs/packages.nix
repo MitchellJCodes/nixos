@@ -34,9 +34,18 @@
       bat
       tldr
       ddcutil
+      sl
+
+      # Formatters
       prettier
       nixfmt
-      sl
+      rustfmt
+      ruff
+      black
+      stylua
+      gofumpt
+      shfmt
+      taplo
 
       # File systems
       btrfs-progs
