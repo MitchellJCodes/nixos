@@ -55,7 +55,8 @@
 
     script = ''
       flatpak install --system --noninteractive flathub \
-        com.github.tchx84.Flatseal
+        com.github.tchx84.Flatseal \
+        com.usebottles.bottles
     '';
 
     serviceConfig.Type = "oneshot";
