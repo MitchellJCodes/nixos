@@ -35,8 +35,17 @@
       tldr
       ddcutil
       prettier
-      nixfmt-tree
+      nixfmt
       sl
+
+      # File systems
+      btrfs-progs
+      e2fsprogs
+      xfsprogs
+      f2fs-tools
+      exfatprogs
+      ntfs3g
+      dosfstools
 
       # Terminal
       # foot
@@ -73,6 +82,7 @@
       gearlever
       comaps
       seahorse
+      btrfs-assistant
 
       # Office
       kdePackages.okular
@@ -90,7 +100,7 @@
     enable = true;
     nix-direnv.enable = true;
   };
-    
+
   programs.neovim = {
     enable = true;
     viAlias = true;

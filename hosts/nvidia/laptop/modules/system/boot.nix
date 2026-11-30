@@ -2,6 +2,18 @@
 
 {
   boot = {
+    # Filesystems
+    suppportedFilesystems = {
+      btrfs = true;
+      ext4 = true;
+      xfs = true;
+      f2fs = true;
+      exfat = true;
+      ntfs = true;
+      vfat = true;
+      cifs = true;
+    };
+
     plymouth = {
       enable = true;
       theme = "spinner";
