@@ -39,13 +39,13 @@
       # Formatters
       prettier
       nixfmt
-      rustfmt
       ruff
-      black
+      rustfmt
       stylua
       gofumpt
       shfmt
       taplo
+      clang-tools
 
       # File systems
       btrfs-progs
