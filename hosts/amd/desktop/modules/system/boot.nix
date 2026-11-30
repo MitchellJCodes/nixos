@@ -3,7 +3,7 @@
 {
   boot = {
     # Filesystems
-    suppportedFilesystems = {
+    supportedFilesystems = {
       btrfs = true;
       ext4 = true;
       xfs = true;
