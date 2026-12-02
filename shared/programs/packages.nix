@@ -83,7 +83,6 @@
       gnome-disk-utility
       audacity
       signal-desktop
-      mousam
       xarchiver
       localsend
       system-config-printer
