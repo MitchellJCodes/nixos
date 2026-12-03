@@ -116,8 +116,6 @@
     vimAlias = true;
   };
 
-  programs.evolution.enable = true;
-
   programs.lazygit.enable = true;
 
   # OBS-Studio
