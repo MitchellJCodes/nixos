@@ -30,7 +30,6 @@
     lutris
     goverlay
     mangohud
-    pcsx2
     # ...
   ];
 }
