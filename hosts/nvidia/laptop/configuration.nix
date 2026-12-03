@@ -30,8 +30,6 @@
     ../../../shared/services/howdy.nix
     ../../../shared/services/services.nix
 
-    ../../../shared/dotfiles/dotfiles.nix
-
     # Host specific
     ./modules/system/networking.nix
     ./modules/system/boot.nix
