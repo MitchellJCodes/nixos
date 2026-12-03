@@ -6,8 +6,8 @@
     ../../../shared/system/audio.nix
     ../../../shared/system/greeter.nix
     ../../../shared/system/swap.nix
-    # ../../../shared/system/users.nix
-    ../../../shared/system/users-fish.nix
+    ../../../shared/system/users.nix
+    # ../../../shared/system/users-fish.nix
 
     # ../../../shared/hardware/nvidia.nix
     ../../../shared/hardware/nvidia-laptop.nix
