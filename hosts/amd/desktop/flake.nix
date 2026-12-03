@@ -3,7 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
 
     millennium = {
       url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
@@ -11,19 +10,12 @@
     };
 
     luciole.url = "github:noctalia-dev/luciole/cachix";
-
-    dotfiles = {
-      url = "github:mitchelljcodes/dotfiles";
-      flake = false;
-    };
   };
 
   outputs =
     inputs@{
       self,
       nixpkgs,
-      nixpkgs-stable,
-      dotfiles,
       millennium,
       ...
     }:
@@ -37,9 +29,7 @@
         specialArgs = {
           inherit
             inputs
-            dotfiles
             username
-            nixpkgs-stable
             ;
         };
 
@@ -49,7 +39,6 @@
               millennium.overlays.default
             ];
           }
-          ./stable-packages.nix
           ./configuration.nix
         ];
       };

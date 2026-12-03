@@ -1,109 +1,103 @@
 {
   config,
   pkgs,
-  pkgs-stable,
   ...
 }:
 
 {
   # General Packages
-  environment.systemPackages =
-    (with pkgs; [
-      # CLI
-      tree-sitter
-      wl-clipboard
-      eza
-      btop
-      yazi
-      file
-      fastfetch
-      pywalfox-native
-      git
-      helix
-      ripgrep
-      ffmpeg
-      _7zz
-      jq
-      poppler
-      fd
-      fzf
-      resvg
-      imagemagick
-      xdg-user-dirs
-      glib
-      bat
-      tldr
-      ddcutil
-      sl
+  environment.systemPackages = with pkgs; [
+    # CLI
+    tree-sitter
+    wl-clipboard
+    eza
+    btop
+    yazi
+    file
+    fastfetch
+    pywalfox-native
+    git
+    helix
+    ripgrep
+    ffmpeg
+    _7zz
+    jq
+    poppler
+    fd
+    fzf
+    resvg
+    imagemagick
+    xdg-user-dirs
+    glib
+    bat
+    tldr
+    ddcutil
+    sl
 
-      # Formatters
-      prettier
-      nixfmt
-      ruff
-      rustfmt
-      stylua
-      gofumpt
-      shfmt
-      taplo
-      clang-tools
+    # Formatters
+    prettier
+    nixfmt
+    ruff
+    rustfmt
+    stylua
+    gofumpt
+    shfmt
+    taplo
+    clang-tools
 
-      # File systems
-      btrfs-progs
-      e2fsprogs
-      xfsprogs
-      f2fs-tools
-      exfatprogs
-      ntfs3g
-      dosfstools
+    # File systems
+    btrfs-progs
+    e2fsprogs
+    xfsprogs
+    f2fs-tools
+    exfatprogs
+    ntfs3g
+    dosfstools
 
-      # Terminal
-      # foot
-      ghostty
+    # Terminal
+    # foot
+    ghostty
 
-      # Theme
-      bibata-cursors
-      papirus-icon-theme
-      adw-gtk3
-      nwg-look
-      kdePackages.qt6ct
-      mpvpaper
+    # Theme
+    bibata-cursors
+    papirus-icon-theme
+    adw-gtk3
+    nwg-look
+    kdePackages.qt6ct
+    mpvpaper
 
-      # Shell
-      starship
-      zoxide
-      atuin
-      zellij
+    # Shell
+    starship
+    zoxide
+    atuin
+    zellij
 
-      # Applications
-      mpv
-      snapshot
-      rhythmbox
-      qalculate-gtk
-      imv
-      gnome-disk-utility
-      audacity
-      signal-desktop
-      xarchiver
-      localsend
-      system-config-printer
-      komikku
-      gearlever
-      comaps
-      seahorse
-      btrfs-assistant
-      bazaar
+    # Applications
+    mpv
+    snapshot
+    rhythmbox
+    qalculate-gtk
+    imv
+    gnome-disk-utility
+    audacity
+    signal-desktop
+    xarchiver
+    localsend
+    system-config-printer
+    komikku
+    gearlever
+    comaps
+    seahorse
+    btrfs-assistant
+    bazaar
 
-      # Office
-      kdePackages.okular
-      libreoffice
-      hunspell
-      hunspellDicts.en_US
-      hyphenDicts.en_US
-    ])
-    ++ (with pkgs-stable; [
-      # Stable packages (nixos-26.05)
-      #...
-    ]);
+    # Office
+    kdePackages.okular
+    libreoffice
+    hunspell
+    hunspellDicts.en_US
+    hyphenDicts.en_US
+  ];
 
   programs.direnv = {
     enable = true;
