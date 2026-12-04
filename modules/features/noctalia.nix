@@ -9,6 +9,8 @@
     environment.systemPackages = [
       (pkgs.python3.withPackages (ps:
         with ps; [
+          pip
+          virtualenv
           numpy
           onnxruntime
           pillow
