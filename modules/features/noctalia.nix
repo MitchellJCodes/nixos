@@ -1,10 +1,19 @@
-{...}: {
+{pkgs, ...}: {
   flake.modules.nixos.noctalia = {...}: {
     programs.noctalia = {
       enable = true;
       systemd.enable = true;
       recommendedServices.enable = true;
     };
+
+    environment.systemPackages = [
+      (pkgs.python3.withPackages (ps:
+        with ps; [
+          numpy
+          onnxruntime
+          pillow
+        ]))
+    ];
   };
 
   flake.modules.homeManager.noctalia = {...}: {
