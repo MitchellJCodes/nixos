@@ -1,0 +1,13 @@
+[output."Samsung Electric Company LS27HG55x H4CL825037"]
+position = [0, 0]
+scale = 1
+vrr = "fullscreen"
+hdr = "auto"
+min_workspaces = 1
+
+[output."Thermotrex Corporation TL140ADXP02-0 Unknown"]
+position = [2560, 160]
+scale = 1.6
+vrr = "always"
+hdr = "auto"
+min_workspaces = 1
