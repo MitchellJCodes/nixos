@@ -36,6 +36,7 @@
         tldr
         ddcutil
         sl
+        nix-search-tv
 
         # Formatters
         prettier
