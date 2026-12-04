@@ -1,5 +1,5 @@
-{pkgs, ...}: {
-  flake.modules.nixos.noctalia = {...}: {
+{...}: {
+  flake.modules.nixos.noctalia = {pkgs, ...}: {
     programs.noctalia = {
       enable = true;
       systemd.enable = true;
