@@ -483,16 +483,11 @@ wallpaper_scheme = "m3-content"
         "gtk4",
         "ghostty",
         "helix",
-        "hyprland",
         "kcolorscheme",
         "kitty",
-        "labwc",
         "luciole",
-        "mango",
         "niri",
         "qt",
-        "scroll",
-        "sway",
         "umbriel",
         "wezterm"
     ]
@@ -511,8 +506,6 @@ wallpaper_scheme = "m3-content"
         "sidra",
         "sone",
         "sonora",
-        "spicetify",
-        "spicetify-noctalia",
         "spotifast",
         "supersonic",
         "tauon",
@@ -622,19 +615,19 @@ wallpaper_scheme = "m3-content"
     ]
 
 [wallpaper]
-directory = "/home/mitch/.config/wallpapers"
-directory_dark = "/home/mitch/.config/wallpapers/Dark"
-directory_light = "/home/mitch/.config/wallpapers/Light"
+directory = "/home/mitch/Pictures/Wallpapers"
+directory_dark = "/home/mitch/Pictures/Wallpapers/Dark"
+directory_light = "/home/mitch/Pictures/Wallpapers/Light"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
 
     [wallpaper.last]
-    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/.config/wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
 
     [wallpaper.monitors.WL-1]
     path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-22.jpg"
@@ -643,7 +636,7 @@ transition_on_startup = true
     path = "/home/mitch/.config/wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-03.jpg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
 
     [wallpaper.monitors.winit]
     path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-13.jpg"
