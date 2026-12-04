@@ -26,6 +26,11 @@
         memorySize = 4096;
         cores = 4;
         graphics = true;
+
+        qemu.options = [
+          "-device virtio-vga-gl"
+          "-display gtk,gl=on"
+        ];
       };
     };
 
