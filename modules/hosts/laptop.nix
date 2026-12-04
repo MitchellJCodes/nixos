@@ -27,6 +27,7 @@ in
       config.flake.modules.nixos."luciole"
       config.flake.modules.nixos."librewolf"
       config.flake.modules.nixos."gaming"
+      config.flake.modules.nixos."retro-gaming"
       config.flake.modules.nixos."packages"
       config.flake.modules.nixos."thunderbird"
       config.flake.modules.nixos."virt-manager"
