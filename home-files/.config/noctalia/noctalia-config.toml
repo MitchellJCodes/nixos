@@ -11,7 +11,7 @@ margin_ends = 0
 radius = 20
 radius_top_left = 0
 radius_top_right = 0
-start = [ "workspaces" ]
+start = [ "workspaces", "bar", "ribbon" ]
 
 [brightness]
 enable_ddcutil = true
@@ -382,7 +382,13 @@ panel_placement = "floating"
 panel_position = "center"
 
 [plugins]
-enabled = [ "prponkshe/umbriel-displays", "nzlov/daily-wallpaper", "dotnetrob/cat" ]
+enabled = [
+    "prponkshe/umbriel-displays",
+    "nzlov/daily-wallpaper",
+    "dotnetrob/cat",
+    "luochen1990/niri-ribbon",
+    "noctalia/umbriel-companion"
+]
 
 [shell]
 app_icon_color = "primary"
@@ -649,6 +655,11 @@ unit = "imperial"
 [widget.active_window]
 colorize_icons = false
 
+[widget.bar]
+color = "secondary"
+icon_color = "secondary"
+type = "noctalia/umbriel-companion:bar"
+
 [widget.battery]
 color = "secondary"
 display_mode = "graphic"
@@ -671,6 +682,11 @@ glyph = "power"
 
 [widget.mpvpaper]
 type = "noctalia/mpvpaper:mpvpaper"
+
+[widget.ribbon]
+gaps = 16.0
+hide_non_scrolling = true
+type = "luochen1990/niri-ribbon:ribbon"
 
 [widget.taskbar]
 colorize_icons = false
