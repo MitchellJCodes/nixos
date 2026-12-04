@@ -93,7 +93,6 @@
       comaps
       seahorse
       btrfs-assistant
-      bazaar
 
       # Office
       kdePackages.okular
