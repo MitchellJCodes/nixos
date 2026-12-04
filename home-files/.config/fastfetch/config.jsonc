@@ -43,12 +43,12 @@
       "type": "os",
     },
     {
-      "key": "│ {#35}󱄅 nix system  {#keys}│",
+      "key": "│ {#35}󱄅 nix sys  {#keys}│",
       "type": "packages",
       "format": "{nix-system} packages",
     },
     {
-      "key": "│ {#36}󰏖 nix profile {#keys}│",
+      "key": "│ {#36}󰏖 nix prof {#keys}│",
       "type": "packages",
       "format": "{?nix-user}{nix-user} packages{?}",
     },
