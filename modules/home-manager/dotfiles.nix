@@ -18,6 +18,7 @@
       "gtk-3.0/settings.ini".source = ../../home-files/.config/gtk-3.0/settings.ini;
       "gtk-4.0/settings.ini".source = ../../home-files/.config/gtk-4.0/settings.ini;
       "helix/config.toml".source = ../../home-files/.config/helix/config.toml;
+      "helix/languages.toml".source = ../../home-files/.config/helix/languages.toml
       "kitty/kitty.conf".source = ../../home-files/.config/kitty/kitty.conf;
       "niri/cfg/animation.kdl".source = ../../home-files/.config/niri/cfg/animation.kdl;
       "niri/cfg/autostart.kdl".source = ../../home-files/.config/niri/cfg/autostart.kdl;

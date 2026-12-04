@@ -40,7 +40,7 @@
 
         # Formatters
         prettier
-        nixfmt
+        alejandra
         ruff
         rustfmt
         stylua
@@ -48,6 +48,9 @@
         shfmt
         taplo
         clang-tools
+
+        # lsps
+        nil
 
         # File systems
         btrfs-progs
