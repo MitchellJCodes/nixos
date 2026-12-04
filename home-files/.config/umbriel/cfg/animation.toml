@@ -1,3 +1,6 @@
 # https://docs.noctalia.dev/umbriel/effects/
 [animation]
 enabled = true
+
+[animation.windows_drag]
+physics = true
