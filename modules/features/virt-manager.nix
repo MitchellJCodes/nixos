@@ -20,6 +20,14 @@
       };
     };
 
+    # Nixvm
+    virtualisation.vmVariant = {
+      virtualisation = {
+        memorySize = 4096;
+        cores = 4;
+        graphics = true;
+    };
+
     # Virt-manager GUI
     programs.virt-manager.enable = true;
 
