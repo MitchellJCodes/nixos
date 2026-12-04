@@ -3,7 +3,7 @@
 numlock_toggle = true
 
 [input.focus]
-follows_mouse = "always"
+follows_mouse = "sloppy"
 
 [input.cursor]
 theme = "Bibata-Modern-Ice"
