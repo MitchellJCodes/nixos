@@ -9,6 +9,11 @@ blur_optimized = false
 match.content_type = "game"
 tearing = true
 
+# Only show title bars when stacking
+[[window_rule]]
+match.layout = "stacking"
+title_bar = "on"
+
 # Noctalia settings
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
