@@ -13,6 +13,8 @@ alias ff = fastfetch
 alias neofetch = fastfetch
 alias helix = hx
 alias lg = lazygit
+alias nix-list = sudo nix-env --list-generations --profile /nix/var/nix/profiles/system
+alias nix-gc = sudo nix-collect-garbage -d
 
 # Direnv integration
 use std/config *
