@@ -26,6 +26,7 @@
         memorySize = 4096;
         cores = 4;
         graphics = true;
+      };
     };
 
     # Virt-manager GUI
