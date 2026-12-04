@@ -1,22 +1,23 @@
-{ ... }:
-{
-  flake.modules.nixos.optional-users-fish = { pkgs, username, ... }:
+{...}: {
+  flake.modules.nixos.optional-users-fish = {
+    pkgs,
+    username,
+    ...
+  }: {
+    users.users.${username} = {
+      isNormalUser = true;
+      description = username;
 
-{
-  users.users.${username} = {
-    isNormalUser = true;
-    description = username;
+      extraGroups = [
+        "networkmanager"
+        "wheel"
+      ];
 
-    extraGroups = [
-      "networkmanager"
-      "wheel"
-    ];
+      packages = [];
 
-    packages = [ ];
+      shell = pkgs.fish;
+    };
 
-    shell = pkgs.fish;
+    programs.fish.enable = true;
   };
-
-  programs.fish.enable = true;
-};
 }

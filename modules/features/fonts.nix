@@ -1,49 +1,46 @@
-{ ... }:
-{
-  flake.modules.nixos.fonts = { pkgs, ... }:
+{...}: {
+  flake.modules.nixos.fonts = {pkgs, ...}: {
+    fonts = {
+      fontconfig = {
+        enable = true;
 
-{
-  fonts = {
-    fontconfig = {
-      enable = true;
+        defaultFonts = {
+          serif = [
+            "Noto Serif"
+          ];
 
-      defaultFonts = {
-        serif = [
-          "Noto Serif"
-        ];
+          sansSerif = [
+            "Adwaita Sans"
+            "Noto Sans"
+          ];
 
-        sansSerif = [
-          "Adwaita Sans"
-          "Noto Sans"
-        ];
+          monospace = [
+            "AdwaitaMono Nerd Font"
+          ];
 
-        monospace = [
-          "AdwaitaMono Nerd Font"
-        ];
-
-        emoji = [
-          "Noto Color Emoji"
-        ];
+          emoji = [
+            "Noto Color Emoji"
+          ];
+        };
       };
+
+      packages = with pkgs; [
+        # UI
+        adwaita-fonts
+
+        # Programming
+        nerd-fonts.adwaita-mono
+
+        # General text
+        noto-fonts
+        noto-fonts-cjk-sans
+        noto-fonts-cjk-serif
+        noto-fonts-color-emoji
+
+        # Compatibility
+        liberation_ttf
+        corefonts
+      ];
     };
-
-    packages = with pkgs; [
-      # UI
-      adwaita-fonts
-
-      # Programming
-      nerd-fonts.adwaita-mono
-
-      # General text
-      noto-fonts
-      noto-fonts-cjk-sans
-      noto-fonts-cjk-serif
-      noto-fonts-color-emoji
-
-      # Compatibility
-      liberation_ttf
-      corefonts
-    ];
   };
-};
 }

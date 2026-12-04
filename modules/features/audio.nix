@@ -1,19 +1,16 @@
-{ ... }:
-{
-  flake.modules.nixos.audio = { ... }:
+{...}: {
+  flake.modules.nixos.audio = {...}: {
+    security.rtkit.enable = true;
 
-{
-  security.rtkit.enable = true;
-
-  services.pipewire = {
-    enable = true;
-
-    alsa = {
+    services.pipewire = {
       enable = true;
-      support32Bit = true;
-    };
 
-    pulse.enable = true;
+      alsa = {
+        enable = true;
+        support32Bit = true;
+      };
+
+      pulse.enable = true;
+    };
   };
-};
 }

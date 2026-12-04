@@ -1,12 +1,15 @@
-{ ... }:
-{
-  flake.modules.nixos.nushell = { pkgs, username, ... }: {
+{...}: {
+  flake.modules.nixos.nushell = {
+    pkgs,
+    username,
+    ...
+  }: {
     users.users.${username}.shell = pkgs.nushell;
-    environment.shells = [ pkgs.nushell ];
-    environment.systemPackages = [ pkgs.nushell ];
+    environment.shells = [pkgs.nushell];
+    environment.systemPackages = [pkgs.nushell];
   };
 
-  flake.modules.homeManager.nushell = { ... }: {
+  flake.modules.homeManager.nushell = {...}: {
     xdg.configFile = {
       "nushell/atuin.nu".source = ../../home-files/.config/nushell/atuin.nu;
       "nushell/config.nu".source = ../../home-files/.config/nushell/config.nu;

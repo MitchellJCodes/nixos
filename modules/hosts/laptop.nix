@@ -1,8 +1,10 @@
-{ config, inputs, ... }:
-let
-  username = "mitch";
-in
 {
+  config,
+  inputs,
+  ...
+}: let
+  username = "mitch";
+in {
   flake.nixosConfigurations.laptop = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
@@ -11,7 +13,7 @@ in
     };
 
     modules = [
-      { nixpkgs.overlays = [ inputs.millennium.overlays.default ]; }
+      {nixpkgs.overlays = [inputs.millennium.overlays.default];}
       inputs.home-manager.nixosModules.default
 
       config.flake.modules.nixos."audio"

@@ -1,6 +1,5 @@
-{ ... }:
-{
-  flake.modules.nixos.noctalia = { ... }: {
+{...}: {
+  flake.modules.nixos.noctalia = {...}: {
     programs.noctalia = {
       enable = true;
       systemd.enable = true;
@@ -8,7 +7,7 @@
     };
   };
 
-  flake.modules.homeManager.noctalia = { ... }: {
+  flake.modules.homeManager.noctalia = {...}: {
     xdg.configFile."noctalia/noctalia-config.toml".source =
       ../../home-files/.config/noctalia/noctalia-config.toml;
   };
