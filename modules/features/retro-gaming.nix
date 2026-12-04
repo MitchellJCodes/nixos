@@ -12,6 +12,8 @@
             genesis-plus-gx # Sega Genesis / Mega Drive, Master System, Game Gear
             gambatte # Game Boy / Game boy Color
             mupen64plus # Nintendo 64
+            beetle-psx-hw # PlayStation 1
+            melonds # Nintendo DS
           ]
         ))
 
