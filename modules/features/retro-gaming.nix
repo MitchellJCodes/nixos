@@ -11,7 +11,7 @@
             snes9x # SNES / Super Famicom
             genesis-plus-gx # Sega Genesis / Mega Drive, Master System, Game Gear
             gambatte # Game Boy / Game boy Color
-            mupen64plus-next # Nintendo 64
+            mupen64plus # Nintendo 64
           ]
         ))
 
