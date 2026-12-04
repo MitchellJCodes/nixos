@@ -43,16 +43,6 @@
       "type": "os",
     },
     {
-      "key": "│ {#35}󱄅 nix sys  {#keys}│",
-      "type": "packages",
-      "format": "{nix-system} packages",
-    },
-    {
-      "key": "│ {#36}󰏖 nix prof {#keys}│",
-      "type": "packages",
-      "format": "{?nix-user}{nix-user} packages{?}",
-    },
-    {
       "key": "│ {#35} kernel  {#keys}│",
       "type": "kernel",
     },
