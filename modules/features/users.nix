@@ -2,7 +2,7 @@
   flake.modules.nixos.users = {username, ...}: {
     users.users.${username} = {
       isNormalUser = true;
-      initalPassword = "test";
+      initialPassword = "test";
       description = username;
 
       extraGroups = [
