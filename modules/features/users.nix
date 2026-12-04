@@ -9,6 +9,5 @@
         "wheel"
       ];
     };
-    virtualisation.vmVariant.users.users.${username}.initialPassword = "test";
   };
 }
