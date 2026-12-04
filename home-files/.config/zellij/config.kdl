@@ -301,11 +301,19 @@ show_startup_tips false
 // Don't show release notes
 show_release_notes false
 
-// Closing Ghostty should actually terminate Zellij
-// on_force_close "quit"
+// Don't draw pane boarders
+pane_frames false
 
-// Don't keep serialized sessions around
-// session_serialization false
+terminal {
+    // Font
+    font "AdwaitaMono Nerd Font Mono"
+    font_size 13
 
-// Don't draw borders around panes
-// pane_frames false
+    // Window appearance
+    opacity 0.8
+    padding 10
+    blur false
+
+    // Cursor
+    cursor_style "block"
+}
