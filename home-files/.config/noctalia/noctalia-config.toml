@@ -370,6 +370,10 @@ background_opacity = 0.59999998658895493
 config_path = "~/.config/umbriel/cfg/outputs.toml"
 panel_layer = "overlay"
 
+[plugin_settings."noctalia/screen_recorder"]
+audio_source = "both"
+video_codec = "av1"
+
 [plugin_settings."noctalia/wallhaven"]
 download_dir = "/home/mitch/.config/wallpapers"
 
@@ -387,19 +391,26 @@ enabled = [
     "nzlov/daily-wallpaper",
     "dotnetrob/cat",
     "luochen1990/niri-ribbon",
-    "noctalia/umbriel-companion"
+    "noctalia/umbriel-companion",
+    "noctalia/wallpaper_depth",
+    "noctalia/kaomoji",
+    "noctalia/translator"
 ]
 
 [shell]
 app_icon_color = "primary"
-avatar_path = "/home/mitch/.face.png"
+avatar_path = "/home/mitch/Pictures/.face.png"
 font_family = "Adwaita Sans"
 niri_overview_type_to_launch_enabled = true
 password_style = "random"
 polkit_agent = true
 polkit_colorize_icons = false
 screen_time_colorize_icons = false
+settings_window_translucent = true
 telemetry_enabled = false
+umbriel_audio_provider_enabled = true
+umbriel_overview_close_on_launch_enabled = true
+umbriel_overview_type_to_launch_enabled = true
 
     [shell.greeter_sync]
     auto_sync = true
@@ -417,7 +428,10 @@ telemetry_enabled = false
     transparency_mode = "glass"
 
     [shell.screenshot]
+    annotate = true
+    confirm_region = true
     directory = "~/Pictures/Screenshots"
+    region_modifier = "super"
 
     [[shell.session.actions]]
     action = "lock"
@@ -627,7 +641,7 @@ transition_on_startup = true
     path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/mitch/.config/wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
 
     [wallpaper.monitors.WL-1]
     path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-22.jpg"
