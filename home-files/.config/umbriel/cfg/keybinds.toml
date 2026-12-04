@@ -27,6 +27,7 @@
 "Mod+Ctrl+Q" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+D" = { action = "spawn noctalia msg panel-toggle prponkshe/umbriel-displays:panel", repeat = false }
 "Alt+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
+"Mod+Z" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", repeat = false }
 
 # Media controls
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_inhibited = true }
