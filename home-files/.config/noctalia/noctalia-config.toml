@@ -491,23 +491,126 @@ wallpaper_scheme = "m3-content"
         "wezterm"
     ]
     community_ids = [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "hermes",
+        "opencode",
+        "pi-agent",
+        "feishin",
+        "meiro",
+        "openmeters",
+        "pear-desktop",
+        "ratune",
+        "sidra",
+        "sone",
+        "sonora",
+        "spicetify",
+        "spicetify-noctalia",
+        "spotifast",
+        "supersonic",
+        "tauon",
+        "ytm-player",
+        "brave",
+        "brave-origin",
         "chromium-based",
         "pywalfox",
+        "pywalfox-beta4",
+        "qutebrowser",
+        "ungoogled-chromium",
+        "vivaldi",
         "zen-browser",
+        "cressida",
+        "discord",
+        "halloy",
+        "iamb",
+        "karere",
+        "nchat",
+        "sable",
+        "senpai",
+        "serein",
+        "slick",
+        "tele",
+        "telegram",
+        "yapfast",
+        "zapfast",
+        "driftwm",
+        "jay",
+        "blender",
+        "darktable",
+        "gimp",
+        "gnome-text-editor",
+        "inkscape",
         "lazyvim",
         "libreoffice",
+        "micro",
+        "musescore",
         "neovim",
+        "obsidian",
+        "rawmakase",
+        "rhun",
+        "sublime-merge",
+        "sublime-text",
+        "tinkerwell",
+        "vscode",
         "zed",
+        "archetype-pokemmo",
         "heroiclauncher",
+        "pandora-launcher",
+        "prismlauncher",
         "steam",
+        "wayvr",
+        "fuzzel",
+        "rofi",
+        "velo",
+        "vicinae",
         "walker",
+        "yeet",
+        "betterbird",
         "fastfetch",
+        "flea",
+        "hyprfm",
+        "mailspring",
         "obs",
+        "seanime",
+        "sioyek",
+        "siyuan",
+        "speedcrunch",
+        "strata",
+        "stremio-enhanced",
         "thunderbird",
+        "zathura",
+        "cosmic",
+        "dux-icons-color",
+        "dux-icons-standard",
+        "fcitx5",
+        "gruvbox-plus-icons",
+        "hyprtoolkit",
+        "ibus",
+        "nordend",
         "papirus-icons",
+        "rummage",
+        "snappy-switcher",
+        "thunar",
+        "whitesur-icons",
         "bat",
+        "eza",
+        "fzf",
+        "glow",
+        "herdr",
+        "herdr-app",
+        "konsole",
+        "lazydocker",
         "lazygit",
+        "lsd",
+        "oh-my-posh",
+        "retch",
+        "rio",
         "starship",
+        "superfile",
+        "surgedm",
+        "tmux",
+        "tuios",
         "yazi",
         "zellij"
     ]
@@ -519,7 +622,25 @@ directory_light = "/home/mitch/.config/wallpapers/Light"
 transition_on_startup = true
 
     [wallpaper.default]
-path = "/home/mitch/.config/wallpapers/Light/26-Tahoe-Beach-Day.png"
+    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+
+    [wallpaper.last]
+    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+
+    [wallpaper.monitors.WL-1]
+    path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-22.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/mitch/.config/wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-03.jpg"
+
+    [wallpaper.monitors.eDP-2]
+    path = "/home/mitch/.config/wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+
+    [wallpaper.monitors.winit]
+    path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-13.jpg"
 
 [weather]
 auto_locate = true
