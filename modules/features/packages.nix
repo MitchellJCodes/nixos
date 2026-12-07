@@ -45,6 +45,7 @@
       taplo
       clang-tools
       nil
+      marksman
       ltex-ls-plus
 
       # File systems
