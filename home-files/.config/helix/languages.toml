@@ -1,3 +1,10 @@
+[language-server.ltex-ls-plus]
+command = "ltex-ls-plus"
+
+[language-server.ltex-ls-plus.config]
+ltex.language = "en-US"
+ltex.diagnosticSeverity = "warning"
+
 # JavaScript / TypeScript
 [[language]]
 name = "javascript"
@@ -79,6 +86,7 @@ scope = "source.md"
 file-types = ["md", "livemd", "markdown", "mdx", "mkd", "mkdn", "mdwn", "mdown"]
 formatter = { command = "prettier", args = ["--stdin-filepath", "%{buffer_name}"] }
 auto-format = true
+language-servers = ["marksman", "ltex-ls-plus"]
 
 # YAML
 [[language]]
