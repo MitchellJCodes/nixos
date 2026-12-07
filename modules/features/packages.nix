@@ -34,7 +34,7 @@
       sl
       nix-search-tv
 
-      # Formatters
+      # Formatters & lsp's
       prettier
       alejandra
       ruff
@@ -44,9 +44,8 @@
       shfmt
       taplo
       clang-tools
-
-      # lsps
       nil
+      ltex-ls-plus
 
       # File systems
       btrfs-progs
