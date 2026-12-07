@@ -28,7 +28,6 @@
       "niri/cfg/misc.kdl".source = ../../home-files/.config/niri/cfg/misc.kdl;
       "niri/cfg/rules.kdl".source = ../../home-files/.config/niri/cfg/rules.kdl;
       "niri/config.kdl".source = ../../home-files/.config/niri/config.kdl;
-      "nixpkgs/config.nix".source = ../../home-files/.config/nixpkgs/config.nix;
       "umbriel/cfg/animation.toml".source = ../../home-files/.config/umbriel/cfg/animation.toml;
       "umbriel/cfg/autostart.toml".source = ../../home-files/.config/umbriel/cfg/autostart.toml;
       "umbriel/cfg/display.toml".source = ../../home-files/.config/umbriel/cfg/display.toml;
