@@ -25,7 +25,7 @@ offset_x = 0
 offset_y = 5
 
 [overview]
-shortcuts = true
+shortcuts = false
 
 [colors]
 shadow = "#00000077"
