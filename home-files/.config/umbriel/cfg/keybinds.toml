@@ -152,6 +152,7 @@
 "Mod+Alt+N" = "scratchpad-focus-next"
 
 # Screenshots
-"Print" = "spawn noctalia msg screenshot-region"
-"Ctrl+Shift+1" = "spawn noctalia msg screenshot-region"
-"Ctrl+Shift+2" = "spawn noctalia msg screenshot-fullscreen pick"
+"Print" = { action = "spawn noctalia msg panel-toggle crian/screenshot-menu:panel", repeat = false }
+"Ctrl+Shift+1" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Ctrl+Shift+2" = { action = "spawn noctalia msg screenshot-fullscreen pick", repeat = false }
+"Ctrl+Shift+3" = { action = "spawn noctalia msg panel-toggle crian/screenshot-menu:panel", repeat = false }

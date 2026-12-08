@@ -388,13 +388,15 @@ panel_position = "center"
 [plugins]
 enabled = [
     "prponkshe/umbriel-displays",
-    "nzlov/daily-wallpaper",
     "dotnetrob/cat",
     "luochen1990/niri-ribbon",
     "noctalia/umbriel-companion",
     "noctalia/wallpaper_depth",
     "noctalia/kaomoji",
-    "noctalia/translator"
+    "noctalia/translator",
+    "noctalia/mpvpaper",
+    "crian/screenshot-menu",
+    "nzlov/daily-wallpaper"
 ]
 
 [shell]
@@ -635,22 +637,22 @@ directory_light = "/home/mitch/Pictures/Wallpapers/Light"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-07.jpg"
 
     [wallpaper.last]
-    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-07.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/26-Tahoe-Beach-Dawn.png"
 
     [wallpaper.monitors.WL-1]
     path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-22.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/mitch/.config/wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-03.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-06.jpg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-04.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-07.jpg"
 
     [wallpaper.monitors.winit]
     path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-13.jpg"
