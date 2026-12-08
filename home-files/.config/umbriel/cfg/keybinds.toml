@@ -41,6 +41,8 @@
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_inhibited = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_inhibited = true }
 
+"XF86Launch4" = { action = "spawn noctalia msg power-cycle", repeat = false }
+
 "Ctrl+Alt+Delete" = "session-quit"
 "Mod+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 "Mod+Shift+P" = "dpms-off"
