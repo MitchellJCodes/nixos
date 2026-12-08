@@ -366,6 +366,9 @@ colorize_icons = false
 [osd]
 background_opacity = 0.59999998658895493
 
+[plugin_settings."crian/screenshot-menu"]
+panel_layer = "overlay"
+
 [plugin_settings."muhammadessam/umbriel-monitor-control"]
 config_path = "~/.config/umbriel/cfg/outputs.toml"
 panel_layer = "overlay"
