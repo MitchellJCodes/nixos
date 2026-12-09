@@ -13,7 +13,6 @@ in {
     };
 
     modules = [
-      {nixpkgs.overlays = [inputs.millennium.overlays.default];}
       inputs.home-manager.nixosModules.default
 
       config.flake.modules.nixos."audio"
