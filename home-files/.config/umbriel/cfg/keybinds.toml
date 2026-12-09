@@ -98,6 +98,8 @@
 "Mod+End" = { action = "column-focus-last", repeat = false }
 "Mod+Ctrl+Home" = { action = "column-move-to-first", repeat = false }
 "Mod+Ctrl+End" = { action = "column-move-to-last", repeat = false }
+"Mod+Alt+WheelUp" = "zoom-in"
+"Mod+Alt+WheelDown" = "zoom-out"
 
 # Window state and layout
 "Mod+T" = { action = "window-toggle-floating", repeat = false }
