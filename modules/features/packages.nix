@@ -90,7 +90,6 @@
       system-config-printer
       komikku
       gearlever
-      comaps
       seahorse
       btrfs-assistant
 
