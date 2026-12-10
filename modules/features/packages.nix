@@ -94,10 +94,10 @@
       btrfs-assistant
 
       # Office
-      kdePackages.okular
       libreoffice
       hunspell
       hunspellDicts.en_US
+      hyphen
       hyphenDicts.en_US
     ];
 
