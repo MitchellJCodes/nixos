@@ -19,11 +19,11 @@
         "image/*" = "imv-dir.desktop";
 
         # PDF and documents
-        "application/pdf" = "org.kde.okular.desktop";
-        "application/epub+zip" = "org.kde.okular.desktop";
-        "application/x-cbz" = "org.kde.okular.desktop";
-        "application/x-cbr" = "org.kde.okular.desktop";
-        "image/vnd.djvu" = "org.kde.okular.desktop";
+        "application/pdf" = "librewolf.desktop";
+        "application/epub+zip" = "librewolf.desktop";
+        "application/x-cbz" = "librewolf.desktop";
+        "application/x-cbr" = "librewolf.desktop";
+        "image/vnd.djvu" = "librewolf.desktop";
 
         # Text
         "text/plain" = "helix.desktop";
