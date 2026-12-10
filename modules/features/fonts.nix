@@ -39,6 +39,8 @@
 
         # Compatibility
         liberation_ttf
+        Carlito
+        Caladea
         corefonts
       ];
     };
