@@ -79,7 +79,7 @@
       mpv
       jellyfin-desktop
       snapshot
-      rhythmbox
+      quodlibet
       qalculate-gtk
       imv
       gnome-disk-utility
