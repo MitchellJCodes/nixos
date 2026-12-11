@@ -38,9 +38,12 @@
       prettier
       alejandra
       ruff
+      pyright
       rustfmt
+      rust-analyzer
       stylua
       gofumpt
+      gopls
       shfmt
       taplo
       clang-tools
