@@ -124,7 +124,7 @@
 "Mod+Shift+WheelUp" = { action = "window-move-or-workspace-up", cooldown_ms = 150 }
 "Mod+Shift+WheelDown" = { action = "window-move-or-workspace-down", cooldown_ms = 150 }
 "Mod+Tab" = { action = "overview-toggle", repeat = false }
-"Mod+W" = { action = "workspace-set-layout toggle", repeat = false }
+"Mod+O" = { action = "workspace-set-layout toggle", repeat = false }
 "Mod+Alt+W" = { action = "column-toggle-tabbed", repeat = false }
 "Mod+C" = { action = "window-center", repeat = false }
 
