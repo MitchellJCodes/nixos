@@ -26,6 +26,7 @@ offset_y = 5
 
 [overview]
 shortcuts = false
+close_buttons = true
 
 [colors]
 shadow = "#00000077"
