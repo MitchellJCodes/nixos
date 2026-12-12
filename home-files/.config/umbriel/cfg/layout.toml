@@ -12,3 +12,6 @@ center_underfull_strip = false
 
 [workspaces]
 back_and_forth = true
+
+[[scratchpad]]
+layout.mode = "scrolling"
