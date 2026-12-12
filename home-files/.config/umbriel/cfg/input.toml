@@ -1,4 +1,10 @@
 # https://docs.noctalia.dev/umbriel/input/
+[input]
+client_window_drag = true
+window_drag_toggle = "none"
+mod_right_double_click = "none"
+tiled_edge_resize = true
+
 [input.keyboard]
 numlock_toggle = true
 
