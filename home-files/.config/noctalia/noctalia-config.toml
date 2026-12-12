@@ -35,10 +35,13 @@ widget_order = []
 background_opacity = 0.59999998658895493
 border_width = 1.0
 colorize_icons = false
+enabled = true
 launcher_position = "start"
 margin_edge = 10
-pinned = [ "librewolf", "com.mitchellh.ghostty", "io.github.kolunmi.Bazaar", "startcenter", "dev.noctalia.luciole", "steam" ]
+pinned = [ "librewolf", "thunderbird", "com.mitchellh.ghostty", "startcenter", "dev.noctalia.luciole", "steam" ]
 radius = 20
+reserve_space = false
+smart_auto_hide = true
 
 [idle]
 behavior_order = [ "lock", "screen-off", "suspend" ]
@@ -640,13 +643,13 @@ directory_light = "/home/mitch/Pictures/Wallpapers/Light"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/mitch/Pictures/Wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-07.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-11-r1796991473.jpg"
 
     [wallpaper.last]
-    path = "/home/mitch/Pictures/Wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-07.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-11-r1796991473.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/mitch/Pictures/Wallpapers/Light/26-Tahoe-Beach-Dawn.png"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-11-r1796991473.jpg"
 
     [wallpaper.monitors.WL-1]
     path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-22.jpg"
@@ -655,7 +658,7 @@ transition_on_startup = true
     path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-06.jpg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/mitch/Pictures/Wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-07.jpg"
+    path = "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-11-r1796991473.jpg"
 
     [wallpaper.monitors.winit]
     path = "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-13.jpg"
@@ -673,19 +676,21 @@ icon_color = "secondary"
 type = "noctalia/umbriel-companion:bar"
 
 [widget.battery]
-color = "secondary"
+color = "primary"
 display_mode = "graphic"
 enabled = true
 hide_when_full = true
-icon_color = "secondary"
+icon_color = "primary"
 show_label = false
 
 [widget.cat]
 type = "dotnetrob/cat:cat"
 
 [widget.cat_2]
-color = "secondary"
-icon_color = "secondary"
+cat_color = "primary"
+cat_color_mode = "custom"
+color = "primary"
+icon_color = "primary"
 type = "dotnetrob/cat:cat"
 
 [widget.control-center]
