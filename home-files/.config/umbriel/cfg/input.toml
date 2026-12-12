@@ -4,6 +4,7 @@ numlock_toggle = true
 
 [input.focus]
 follows_mouse = "sloppy"
+hover_raises = false
 
 [input.cursor]
 theme = "Bibata-Modern-Ice"
