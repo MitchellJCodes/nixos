@@ -18,6 +18,14 @@ radius = 3
 noise = 0.02
 saturation = 1.5
 
+# Enable glass effects
+# [effects.preset.glass]
+# kind = "backdrop"
+# shader = "glass.glsl"
+
+# [[window_rule]]
+# backdrop_effect = "glass"
+
 [appearance.shadow]
 enabled = true
 softness = 30
