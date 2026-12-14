@@ -1,5 +1,9 @@
 {...}: {
-  flake.modules.nixos.desktop = {pkgs, ...}: {
+  flake.modules.nixos.desktop = {
+    config,
+    pkgs,
+    ...
+  }: {
     # Enable OpenGL
     hardware.graphics = {
       enable = true;
@@ -35,6 +39,31 @@
     # Desktop authentication / connectivity
     security.polkit.enable = true;
     programs.kdeconnect.enable = true;
+    users.users.mitch.extraGroups = [
+      "adbusers"
+      "video"
+    ];
+
+    # V4L2 loopback for AndroidConnect / scrcpy
+    boot.extraModulePackages = with config.boot.kernelPackages; [
+      v4l2loopback
+    ];
+
+    boot.extraModprobeConfig = ''
+      options v4l2loopback devices=1 video_nr=10 card_label="scrcpy-panel" exclusive_caps=0
+    '';
+
+    systemd.services.v4l2loopback = {
+      description = "Load V4L2 loopback for AndroidConnect";
+      wantedBy = ["multi-user.target"];
+      after = ["systemd-modules-load.service"];
+
+      serviceConfig = {
+        Type = "oneshot";
+        ExecStart = "${pkgs.kmod}/bin/modprobe v4l2loopback";
+        RemainAfterExit = true;
+      };
+    };
 
     # Hardware / power
     hardware.bluetooth.enable = true;
