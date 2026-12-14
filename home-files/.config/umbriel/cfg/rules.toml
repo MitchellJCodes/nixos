@@ -3,6 +3,7 @@
 [[window_rule]]
 blur = true
 blur_optimized = false
+blur_client_requests = false
 
 # Allow tearing in games
 [[window_rule]]
