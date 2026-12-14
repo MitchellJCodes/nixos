@@ -1,5 +1,8 @@
 [include.optional]
-files = ["noctalia.toml"]
+files = [
+"noctalia.toml",
+"noctalia-shaders.toml",
+]
 
 [include]
 files = [
