@@ -54,6 +54,11 @@ default_maximize = false
 match.is_focused = false
 opacity = 0.8
 
+# Keep running when unfocused
+[[window_rule]]
+match.app_id = "^obs$"
+background_render = true
+
 # Layer rules
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
