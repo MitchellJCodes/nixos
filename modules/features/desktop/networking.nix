@@ -11,9 +11,13 @@
       firewall = {
         enable = true;
 
-        # LocalSend
-        allowedTCPPorts = [53317];
-        allowedUDPPorts = [53317];
+        allowedTCPPorts = [
+          53317 # Localsend
+        ];
+        allowedUDPPorts = [
+          53317 # Localsend
+          5353 # mDNS discovery
+        ];
       };
     };
 
@@ -24,7 +28,7 @@
     services.avahi = {
       enable = true;
       nssmdns4 = true;
-      openFirewall = false;
+      openFirewall = true;
 
       settings = {
         publish = {
