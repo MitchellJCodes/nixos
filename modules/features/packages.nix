@@ -34,6 +34,13 @@
       sl
       nix-search-tv
 
+      # AndroidConnect
+      android-tools
+      scrcpy
+      psmisc
+      qrencode
+      sshfs
+
       # Formatters & lsp's
       prettier
       alejandra
