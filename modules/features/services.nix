@@ -28,10 +28,6 @@
       binfmt = true;
     };
 
-    services.flatpak = {
-      enable = true;
-    };
-
     # Nix helper & settings
     programs.nh = {
       enable = true;
