@@ -25,7 +25,6 @@ in {
       config.flake.modules.nixos."desktop"
       config.flake.modules.nixos."desktop-defaults"
       config.flake.modules.nixos."fonts"
-      config.flake.modules.nixos."luciole"
       config.flake.modules.nixos."librewolf"
       config.flake.modules.nixos."gaming"
       config.flake.modules.nixos."retro-gaming"
