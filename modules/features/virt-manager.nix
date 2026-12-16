@@ -44,22 +44,15 @@
     environment.systemPackages = with pkgs; [
       virt-manager
       virt-viewer
-
       qemu
       qemu_kvm
-
       swtpm
-
       spice
       spice-gtk
       spice-protocol
-
       dnsmasq
-      bridge-utils
-
       libguestfs
       guestfs-tools
-
       virtiofsd
     ];
 
