@@ -34,8 +34,8 @@ offset_x = 0
 offset_y = 5
 
 [overview]
-shortcuts = false
-close_buttons = false
+shortcuts = true
+close_buttons = true
 
 [colors]
 shadow = "#00000077"
@@ -43,7 +43,7 @@ shadow = "#00000077"
 [hot_corners.top_left]
 enabled = true
 delay_ms = 0
-action = "overview-toggle"
+action = "overview-toggle spread"
 
 [general]
 show_cheatsheet = false
