@@ -43,7 +43,7 @@ shadow = "#00000077"
 [hot_corners.top_left]
 enabled = true
 delay_ms = 0
-action = "overview-toggle spread"
+action = "overview-toggle"
 
 [general]
 show_cheatsheet = false
