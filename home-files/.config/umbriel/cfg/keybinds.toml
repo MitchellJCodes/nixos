@@ -112,8 +112,8 @@
 "Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
 
 "Mod+R" = { action = "window-cycle-primary-extent", repeat = false }
-"Mod+Shift+R" = { action = "window-cycle-primary-extent-back", repeat = false }
-"Mod+Ctrl+R" = { action = "window-cycle-secondary-extent", repeat = false }
+"Mod+Shift+R" = { action = "window-cycle-secondary-extent", repeat = false }
+"Mod+Ctrl+R" = { action = "window-cycle-primary-extent-back", repeat = false }
 "Mod+Ctrl+Shift+R" = { action = "window-cycle-secondary-extent-back", repeat = false }
 "Mod+BracketLeft" = { action = "window-consume-or-expel-left", repeat = false }
 "Mod+BracketRight" = { action = "window-consume-or-expel-right", repeat = false }
