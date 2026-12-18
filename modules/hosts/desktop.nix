@@ -47,6 +47,7 @@ in {
             config.flake.modules.homeManager.dotfiles
             config.flake.modules.homeManager.nushell
             config.flake.modules.homeManager.fish
+            config.flake.modules.homeManager.bash
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.writable-app-state
 
