@@ -19,7 +19,6 @@ in {
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."swap"
       config.flake.modules.nixos."users"
-      config.flake.modules.nixos."shell"
       config.flake.modules.nixos."noctalia"
       config.flake.modules.nixos."cardwired"
       config.flake.modules.nixos."desktop"
