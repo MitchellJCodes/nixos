@@ -1,6 +1,11 @@
 {...}: {
-  flake.modules.homeManager.nix-search-tv = {
-    programs.nix-search-tv = {
+  programs = {
+    television = {
+      enable = true;
+      enableNushellIntegration = true;
+    };
+
+    nix-search-tv = {
       enable = true;
       enableTelevisionIntegration = true;
 
