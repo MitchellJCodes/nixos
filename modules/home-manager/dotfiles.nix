@@ -11,7 +11,6 @@
       "alacritty/alacritty.toml".source = ../../home-files/.config/alacritty/alacritty.toml;
       "btop/btop.conf".source = ../../home-files/.config/btop/btop.conf;
       "fastfetch/config.jsonc".source = ../../home-files/.config/fastfetch/config.jsonc;
-      "fish/config.fish".source = ../../home-files/.config/fish/config.fish;
       "foot/foot.ini".source = ../../home-files/.config/foot/foot.ini;
       "ghostty/config".source = ../../home-files/.config/ghostty/config;
       "gtk-3.0/settings.ini".source = ../../home-files/.config/gtk-3.0/settings.ini;
