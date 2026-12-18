@@ -1,5 +1,9 @@
 {...}: {
-  flake.modules.nixos.users = {username, ...}: {
+  flake.modules.nixos.users = {
+    pkgs,
+    username,
+    ...
+  }: {
     users.defaultUserShell = {
       enable = true;
       package = pkgs.nushell;
