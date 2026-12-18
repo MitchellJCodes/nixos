@@ -1,4 +1,8 @@
 {...}: {
+  flake.modules.nixos.fish = {pkgs, ...}: {
+    programs.fish.enable = true;
+  };
+
   flake.modules.homeManager.fish = {...}: {
     programs.fish = {
       enable = true;
@@ -7,6 +11,8 @@
         ls = "eza --icons";
         ll = "eza -l --icons";
         la = "eza -la --icons";
+
+        lg = "lazygit";
 
         yeet = "paru -Rns";
         ".." = "cd ..";

@@ -19,6 +19,7 @@ in {
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."swap"
       config.flake.modules.nixos."users"
+      config.flake.modules.nixos."fish"
       config.flake.modules.nixos."noctalia"
       config.flake.modules.nixos."cardwired"
       config.flake.modules.nixos."desktop"
@@ -47,8 +48,9 @@ in {
 
           users.mitch.imports = [
             config.flake.modules.homeManager.dotfiles
-            config.flake.modules.homeManager.nushell
+            # config.flake.modules.homeManager.nushell
             config.flake.modules.homeManager.fish
+            config.flake.modules.homeManager.bash
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.writable-app-state
 
