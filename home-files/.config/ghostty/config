@@ -7,5 +7,6 @@ font-size = 13
 confirm-close-surface = false
 quit-after-last-window-closed = false
 cursor-style = block
+shell-integration-features = no-cursor
 
 theme = noctalia
