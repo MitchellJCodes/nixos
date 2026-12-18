@@ -1,13 +1,7 @@
 # Silence banner
 $env.config.show_banner = false
 
-# Shell integrations
-source ~/.config/nushell/starship.nu
-source ~/.config/nushell/zoxide.nu
-source ~/.config/nushell/atuin.nu
-
 # Aliases
-alias cd = z
 alias cat = bat --plain --paging=never
 alias ff = fastfetch
 alias neofetch = fastfetch
@@ -49,3 +43,48 @@ $env.config.keybindings ++= [
         }
     }
 ]
+
+# Fish completer
+let fish_completer = {|place|
+    ^fish --command $"complete '--do-complete=($place.command | str replace --all "'" "\\'" | str join ' ')'"
+    | from tsv --flexible --noheaders --no-infer
+    | rename value description
+    | update value {|row|
+        let value = $row.value
+        let need_quote = ['\' ',' '[' ']' '(' ')' ' ' '\t' "'" '"' "`"] | any {$in in $value}
+
+        if ($need_quote and ($value | path exists)) {
+            let expanded_path = if ($value starts-with '~') {
+                $value | path expand --no-symlink
+            } else {
+                $value
+            }
+
+            $'"($expanded_path | str replace --all "\"" "\\\"")"'
+        } else {
+            $value
+        }
+    }
+}
+
+# Carapace completer
+let carapace_completer = {|place|
+    ^carapace $place.command.0 nushell ...$place.command
+    | from json
+}
+
+# Combined completer
+let external_completer = {|place|
+    match $place.command.0 {
+        # Fish has particularly good Git completions
+        git => $fish_completer
+
+        # Fish handles Nushell's external commands well too
+        nu => $fish_completer
+
+        # Carapace handles everything else
+        _ => $carapace_completer
+    } | do $in $place
+}
+
+$env.config.completions.external.completer = $external_completer
