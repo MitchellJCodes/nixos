@@ -111,6 +111,21 @@
       hyphenDicts.en_US
     ];
 
+    programs.nix-search-tv = {
+      enable = true;
+      enableTelevisionIntegration = true;
+      settings = {
+        indexes = [
+          "nixpkgs"
+          "home-manager"
+          "nixos"
+          "nur"
+          "noogle"
+        ];
+        update_interval = "168h";
+      };
+    };
+
     programs.direnv = {
       enable = true;
       nix-direnv.enable = true;
