@@ -86,5 +86,18 @@ let external_completer = {|place|
         _ => $carapace_completer
     } | do $in $place
 }
-
 $env.config.completions.external.completer = $external_completer
+
+# ls icons
+def ls [
+    --all (-a)
+    --long (-l)
+] {
+    let files = if $all {
+        if $long { ^ls -la } else { ^ls -a }
+    } else {
+        if $long { ^ls -l } else { ^ls }
+    }
+
+    $files | table --icons
+}
