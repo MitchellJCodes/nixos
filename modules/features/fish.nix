@@ -4,9 +4,9 @@
       enable = true;
 
       shellAliases = {
-        ls = "eza --icons --color=never";
-        ll = "eza -l --icons --color=never";
-        la = "eza -la --icons --color=never";
+        ls = "eza --icons";
+        ll = "eza -l --icons";
+        la = "eza -la --icons";
 
         yeet = "paru -Rns";
         ".." = "cd ..";
