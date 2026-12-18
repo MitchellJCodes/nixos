@@ -4,7 +4,7 @@
     username,
     ...
   }: {
-    users.defaultUserShell = {
+    users.users.${username} = {
       enable = true;
       package = pkgs.nushell;
     };
