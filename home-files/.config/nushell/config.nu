@@ -94,9 +94,9 @@ def ls [
     --long (-l)
 ] {
     let files = if $all {
-        if $long { ^ls -la } else { ^ls -a }
+        if $long { command ls -la } else { command ls -a }
     } else {
-        if $long { ^ls -l } else { ^ls }
+        if $long { command ls -l } else { command ls }
     }
 
     $files | table --icons
