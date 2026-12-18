@@ -53,18 +53,6 @@
       options v4l2loopback devices=1 video_nr=10 card_label="scrcpy-panel" exclusive_caps=0
     '';
 
-    systemd.services.v4l2loopback = {
-      description = "Load V4L2 loopback for AndroidConnect";
-      wantedBy = ["multi-user.target"];
-      after = ["systemd-modules-load.service"];
-
-      serviceConfig = {
-        Type = "oneshot";
-        ExecStart = "${pkgs.kmod}/bin/modprobe v4l2loopback";
-        RemainAfterExit = true;
-      };
-    };
-
     # Hardware / power
     hardware.bluetooth.enable = true;
     hardware.i2c.enable = true;
