@@ -5,14 +5,11 @@
     ...
   }: {
     users.users.${username} = {
-      enable = true;
-      package = pkgs.nushell;
-    };
-
-    users.users.${username} = {
       isNormalUser = true;
       initialPassword = "temp";
       description = username;
+
+      shell = pkgs.nushell;
 
       extraGroups = [
         "networkmanager"
