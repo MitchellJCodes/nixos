@@ -79,10 +79,10 @@
       mpvpaper
 
       # Shell
-      starship
-      zoxide
-      atuin
-      zellij
+      # starship
+      # zoxide
+      # atuin
+      # zellij
 
       # Applications
       mpv
