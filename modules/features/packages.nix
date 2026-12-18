@@ -32,7 +32,6 @@
       tldr
       ddcutil
       sl
-      nix-search-tv
 
       # AndroidConnect
       android-tools
