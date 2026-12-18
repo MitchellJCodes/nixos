@@ -87,17 +87,3 @@ let external_completer = {|place|
     } | do $in $place
 }
 $env.config.completions.external.completer = $external_completer
-
-# ls icons
-def ls [
-    --all (-a)
-    --long (-l)
-] {
-    let files = if $all {
-        if $long { command ls -la } else { command ls -a }
-    } else {
-        if $long { command ls -l } else { command ls }
-    }
-
-    $files | table --icons
-}
