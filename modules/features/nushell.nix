@@ -1,21 +1,48 @@
 {...}: {
-  flake.modules.nixos.nushell = {
-    pkgs,
-    username,
-    ...
-  }: {
-    users.users.${username}.shell = pkgs.nushell;
-    environment.shells = [pkgs.nushell];
-    environment.systemPackages = [pkgs.nushell];
-  };
+  flake.modules.homeManager.nushell = {pkgs, ...}: {
+    programs.nushell = {
+      enable = true;
+      loadSessionVariables = true;
 
-  flake.modules.homeManager.nushell = {...}: {
-    xdg.configFile = {
-      "nushell/atuin.nu".source = ../../home-files/.config/nushell/atuin.nu;
-      "nushell/config.nu".source = ../../home-files/.config/nushell/config.nu;
-      "nushell/env.nu".source = ../../home-files/.config/nushell/env.nu;
-      "nushell/starship.nu".source = ../../home-files/.config/nushell/starship.nu;
-      "nushell/zoxide.nu".source = ../../home-files/.config/nushell/zoxide.nu;
+      configFile.source =
+        ../../home-files/.config/nushell/config.nu;
+
+      envFile.source =
+        ../../home-files/.config/nushell/env.nu;
     };
+
+    programs.bash = {
+      enable = true;
+
+      initExtra = ''
+        if [[ $- == *i* ]]; then
+          exec nu
+        fi
+      '';
+    };
+
+    programs.starship = {
+      enable = true;
+      enableNushellIntegration = true;
+    };
+
+    programs.atuin = {
+      enable = true;
+      enableNushellIntegration = true;
+    };
+
+    programs.zoxide = {
+      enable = true;
+      enableNushellIntegration = true;
+    };
+
+    programs.nix-your-shell = {
+      enable = true;
+      enableNushellIntegration = true;
+    };
+
+    # Completions
+    # programs.fish.enable = true;
+    programs.carapace.enable = true;
   };
 }
