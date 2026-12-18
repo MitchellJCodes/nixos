@@ -11,16 +11,6 @@
         ../../home-files/.config/nushell/env.nu;
     };
 
-    programs.bash = {
-      enable = true;
-
-      initExtra = ''
-        if [[ $- == *i* ]]; then
-          exec nu
-        fi
-      '';
-    };
-
     programs.starship = {
       enable = true;
       enableNushellIntegration = true;
@@ -42,7 +32,7 @@
     };
 
     # Completions
-    # programs.fish.enable = true;
+    programs.fish.enable = true;
     programs.carapace.enable = true;
   };
 }
