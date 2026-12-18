@@ -1,3 +1,9 @@
-{pkgs, ...}: {
-  users.users.mitch.shell = pkgs.nushell;
+{...}: {
+  flake.modules.nixos.shell = {
+    pkgs,
+    username,
+    ...
+  }: {
+    users.users.${username}.shell = pkgs.nushell;
+  };
 }
