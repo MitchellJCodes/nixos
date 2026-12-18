@@ -51,6 +51,9 @@ in {
             config.flake.modules.homeManager.nushell
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.writable-app-state
+
+            # Applications
+            config.flake.modules.homeManager.nix-search-tv
           ];
         };
       }
