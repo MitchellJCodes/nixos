@@ -15,6 +15,10 @@
     umbriel = {
       url = "github:noctalia-dev/umbriel/cachix";
     };
+
+    noctalia = {
+      url = "github:noctalia-dev/noctalia/cachix";
+    };
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree ./modules);
