@@ -2,16 +2,14 @@
   flake.modules.nixos.swap = {...}: {
     zramSwap = {
       enable = true;
-      memoryPercent = 25;
+      memoryPercent = 50;
       algorithm = "zstd";
-      priority = 100;
     };
 
     swapDevices = [
       {
-        device = "/swapfile";
-        size = 4096;
-        priority = 10;
+        device = "/var/lib/swapfile";
+        size = 32 * 1024;
       }
     ];
   };
