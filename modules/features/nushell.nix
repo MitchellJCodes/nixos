@@ -55,7 +55,6 @@
       enableNushellIntegration = true;
     };
 
-    # Completions
     programs.carapace = {
       enable = true;
       enableNushellIntegration = true;
