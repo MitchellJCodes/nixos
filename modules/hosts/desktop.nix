@@ -17,7 +17,6 @@ in {
 
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
-      config.flake.modules.nixos."swap"
       config.flake.modules.nixos."users"
       config.flake.modules.nixos."noctalia"
       config.flake.modules.nixos."umbriel"
@@ -32,7 +31,7 @@ in {
       config.flake.modules.nixos."virt-manager"
       config.flake.modules.nixos."howdy"
       config.flake.modules.nixos."services"
-      # config.flake.modules.nixos."desktop-swap"
+      config.flake.modules.nixos."desktop-swap"
 
       config.flake.modules.nixos."desktop-boot"
       config.flake.modules.nixos."desktop-networking"
