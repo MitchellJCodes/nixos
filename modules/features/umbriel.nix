@@ -1,7 +1,7 @@
 {inputs, ...}: {
   flake.modules.nixos.umbriel = {
     imports = [
-      inputs.umbriel.nixosModules.default
+      inputs.umbriel.nixosModules.umbriel
     ];
     nix.settings = {
       extra-substituters = [
@@ -16,7 +16,7 @@
 
   flake.modules.homeManager.umbriel = {...}: {
     imports = [
-      inputs.umbriel.nixosModules.default
+      inputs.umbriel.nixosModules.umbriel
     ];
     programs.umbriel = {
       enable = true;
