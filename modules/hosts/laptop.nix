@@ -17,7 +17,6 @@ in {
 
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
-      config.flake.modules.nixos."swap"
       config.flake.modules.nixos."users"
       config.flake.modules.nixos."fish"
       config.flake.modules.nixos."noctalia"
@@ -34,6 +33,7 @@ in {
       config.flake.modules.nixos."howdy"
       config.flake.modules.nixos."services"
       config.flake.modules.nixos."nvidia-laptop"
+      config.flake.modules.nixos."laptop-swap"
 
       config.flake.modules.nixos."laptop-boot"
       config.flake.modules.nixos."laptop-networking"
