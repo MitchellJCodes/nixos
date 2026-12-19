@@ -13,10 +13,10 @@
       }
     ];
     boot.resumeDevice =
-      "/dev/disk/by-uuid/aeb66706-4135-411c-a87e-0e0d6ddc231a";
+      "/dev/disk/by-uuid/64d1bcf1-ddb4-4f39-bd65-01cbbfb97f91";
 
     boot.kernelParams = [
-      "resume_offset=346662144"
+      "resume_offset=13923677"
     ];
   };
 }
