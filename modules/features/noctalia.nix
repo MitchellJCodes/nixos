@@ -163,6 +163,14 @@
     };
   };
 in {
+  flake.modules.nixos.noctalia = {...}: {
+    imports = [
+      inputs.noctalia.nixosModules.default
+    ];
+    programs.noctalia.enable = true;
+    recommendedServices.enable = true;
+  };
+
   flake.modules.homeManager.noctalia = {...}: {
     imports = [
       inputs.noctalia.homeModules.default
@@ -354,6 +362,7 @@ in {
         ];
 
         shell = {
+          launch_apps_as_systemd_services = true;
           app_icon_color = "primary";
           avatar_path = "/home/mitch/Pictures/.face.png";
           corner_radius_scale = 2.0;
