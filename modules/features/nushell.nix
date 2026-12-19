@@ -14,7 +14,6 @@
       };
 
       shellAliases = {
-        cat = "bat";
         ff = "fastfetch";
         neofetch = "fastfetch";
         helix = "hx";
