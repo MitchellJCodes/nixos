@@ -3,9 +3,9 @@
     # Disable hibernation, but keep regular suspend/sleep
     systemd.sleep.settings.Sleep = {
       AllowSuspend = true;
-      AllowHibernation = false;
-      AllowHybridSleep = false;
-      AllowSuspendThenHibernate = false;
+      AllowHibernation = true;
+      AllowHybridSleep = true;
+      AllowSuspendThenHibernate = true;
     };
 
     # Printing
