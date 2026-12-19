@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.homeModules.umbriel = {pkgs, ...}: {
+  flake.modules.homeModules.umbriel = {pkgs, ...}: {
     programs.umbriel = {
       enable = true;
 
