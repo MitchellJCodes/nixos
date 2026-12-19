@@ -167,7 +167,7 @@ in {
     imports = [
       inputs.noctalia.nixosModules.default
     ];
-    programs.noctalia.enable = true;
+    # programs.noctalia.enable = true;
   };
 
   flake.modules.homeManager.noctalia = {...}: {
