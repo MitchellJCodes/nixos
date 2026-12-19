@@ -598,38 +598,6 @@ in {
           directory_dark = "";
           directory_light = "";
           transition_on_startup = true;
-
-          default.path =
-            "/home/mitch/Pictures/Wallpapers/daily-wallpaper/bing-en-us-2026-12-17-r1797513028.jpg";
-
-          last.path =
-            "/home/mitch/Pictures/Wallpapers/daily-wallpaper/bing-en-us-2026-12-17-r1797513028.jpg";
-
-          monitors = {
-            DP-1.path =
-              "/home/mitch/Pictures/Wallpapers/daily-wallpaper/bing-en-us-2026-12-17-r1797513028.jpg";
-
-            DP-2.path =
-              "/home/mitch/Pictures/Wallpapers/daily-wallpaper/bing-en-us-2026-12-17-r1797513028.jpg";
-
-            DP-3.path =
-              "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-16-r1797435703.jpg";
-
-            HDMI-A-1.path =
-              "/home/mitch/Pictures/Wallpapers/Dark/daily-wallpaper/bing-en-us-2026-12-15-r1797311922.jpg";
-
-            WL-1.path =
-              "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-22.jpg";
-
-            eDP-1.path =
-              "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-06.jpg";
-
-            eDP-2.path =
-              "/home/mitch/Pictures/Wallpapers/Light/daily-wallpaper/bing-en-us-2026-12-11-r1796991473.jpg";
-
-            winit.path =
-              "/home/mitch/.config/wallpapers/daily-wallpaper/bing-en-us-2026-11-13.jpg";
-          };
         };
 
         weather = {
@@ -640,13 +608,13 @@ in {
         widget = {
           active_window.colorize_icons = false;
 
-          bar = {
-            color = "secondary";
-            icon_color = "secondary";
+          widget = {
             type = "noctalia/umbriel-companion:bar";
           };
 
-          bar_2.type = "demencia89/androidconnect:bar";
+          android-connect = {
+            type = "demencia89/androidconnect:bar";
+          };
 
           battery = {
             color = "primary";
@@ -655,16 +623,6 @@ in {
             hide_when_full = true;
             icon_color = "primary";
             show_label = false;
-          };
-
-          cat.type = "dotnetrob/cat:cat";
-
-          cat_2 = {
-            cat_color = "primary";
-            cat_color_mode = "custom";
-            color = "primary";
-            icon_color = "primary";
-            type = "dotnetrob/cat:cat";
           };
 
           control-center = {
@@ -686,9 +644,6 @@ in {
             colorize_icons = false;
             hidden = ["GPU Screen Recorder"];
           };
-
-          wallhaven.type = "noctalia/wallhaven:wallhaven";
-          wallhaven_2.type = "noctalia/wallhaven:wallhaven";
 
           workspaces = {
             colorize_icons = false;
