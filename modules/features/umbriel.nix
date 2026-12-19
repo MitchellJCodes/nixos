@@ -3,6 +3,10 @@
     imports = [
       inputs.umbriel.homeModules.default
     ];
+    xdg.configFile = {
+      "umbriel/noctalia.toml".source = ./noctalia.toml;
+      "umbriel/outputs.toml".source = ./outputs.toml;
+    };
     programs.umbriel = {
       enable = true;
 
