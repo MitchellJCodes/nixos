@@ -66,23 +66,3 @@ let external_completer = {|place|
     } | do $in $place
 }
 $env.config.completions.external.completer = $external_completer
-
-
-# Direnv
-
-# Initialize the PWD hook if it doesn't exist
-# $env.config.hooks.env_change.PWD = (
-#     $env.config.hooks.env_change.PWD? | default []
-# )
-
-# # Add direnv integration
-# $env.config.hooks.env_change.PWD ++= [{||
-#     if (which direnv | is-empty) {
-#         return
-#     }
-
-#     direnv export json
-#         | from json
-#         | default {}
-#         | load-env
-# }]
