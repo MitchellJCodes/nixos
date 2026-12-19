@@ -32,6 +32,7 @@ in {
       config.flake.modules.nixos."virt-manager"
       config.flake.modules.nixos."howdy"
       config.flake.modules.nixos."services"
+      # config.flake.modules.nixos."desktop-swap"
 
       config.flake.modules.nixos."desktop-boot"
       config.flake.modules.nixos."desktop-networking"
