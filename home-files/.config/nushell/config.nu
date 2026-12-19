@@ -11,24 +11,24 @@ alias nix-list = sudo nix-env --list-generations --profile /nix/var/nix/profiles
 alias nix-gc = sudo nix-collect-garbage -d
 
 # Direnv integration
-use std/config *
+# use std/config *
 
-$env.config.hooks.env_change.PWD = (
-    $env.config.hooks.env_change.PWD? | default []
-)
+# $env.config.hooks.env_change.PWD = (
+#     $env.config.hooks.env_change.PWD? | default []
+# )
 
-$env.config.hooks.env_change.PWD ++= [{||
-    if (which direnv | is-empty) {
-        return
-    }
+# $env.config.hooks.env_change.PWD ++= [{||
+#     if (which direnv | is-empty) {
+#         return
+#     }
 
-    direnv export json
-    | from json
-    | default {}
-    | load-env
+#     direnv export json
+#     | from json
+#     | default {}
+#     | load-env
 
-    $env.PATH = do (env-conversions).path.from_string $env.PATH
-}]
+#     $env.PATH = do (env-conversions).path.from_string $env.PATH
+# }]
 
 # Alt+S toggle sudo
 $env.config.keybindings ++= [
