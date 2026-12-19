@@ -359,7 +359,6 @@ in {
           avatar_path = "/home/mitch/Pictures/.face.png";
           corner_radius_scale = 2.0;
           font_family = "Adwaita Sans";
-          niri_overview_type_to_launch_enabled = true;
           password_style = "random";
           polkit_agent = true;
           polkit_colorize_icons = false;
@@ -466,7 +465,6 @@ in {
               "kcolorscheme"
               "kitty"
               "luciole"
-              "niri"
               "qt"
               "umbriel"
               "wezterm"
