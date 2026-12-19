@@ -37,7 +37,7 @@ in {
       config.flake.modules.nixos."desktop-networking"
       ./../../hosts/desktop/hardware-configuration.nix
 
-      # Home Manager is part of the NixOS generation; no separate switch is needed.
+      # Home Manager is part of the NixOS generation
       {
         home-manager = {
           useGlobalPkgs = true;
@@ -51,6 +51,7 @@ in {
             config.flake.modules.homeManager.bash
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.writable-app-state
+            config.flake.modules.homeManager.gtk
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv

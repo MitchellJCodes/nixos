@@ -13,8 +13,6 @@
       "fastfetch/config.jsonc".source = ../../home-files/.config/fastfetch/config.jsonc;
       "foot/foot.ini".source = ../../home-files/.config/foot/foot.ini;
       "ghostty/config".source = ../../home-files/.config/ghostty/config;
-      "gtk-3.0/settings.ini".source = ../../home-files/.config/gtk-3.0/settings.ini;
-      "gtk-4.0/settings.ini".source = ../../home-files/.config/gtk-4.0/settings.ini;
       "helix/config.toml".source = ../../home-files/.config/helix/config.toml;
       "helix/languages.toml".source = ../../home-files/.config/helix/languages.toml;
       "kitty/kitty.conf".source = ../../home-files/.config/kitty/kitty.conf;

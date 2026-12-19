@@ -78,12 +78,6 @@
       kdePackages.qt6ct
       mpvpaper
 
-      # Shell
-      # starship
-      # zoxide
-      # atuin
-      # zellij
-
       # Applications
       mpv
       jellyfin-desktop
