@@ -4,7 +4,9 @@
       enable = true;
 
       shellAliases = {
-        cat = "bat";
+        ls = "eza --icons=auto";
+        ll = "eza -l --icons=auto";
+        la = "eza -la --icons=auto";
         ff = "fastfetch";
         neofetch = "fastfetch";
         helix = "hx";
