@@ -16,7 +16,7 @@
       "/dev/disk/by-uuid/aeb66706-4135-411c-a87e-0e0d6ddc231a";
 
     boot.kernelParams = [
-      "resume_offset=346662144"
+      "resume_offset=350496000"
     ];
   };
 }
