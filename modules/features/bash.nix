@@ -2,6 +2,16 @@
   flake.modules.homeManager.bash = {...}: {
     programs.bash = {
       enable = true;
+
+      shellAliases = {
+        cat = "bat";
+        ff = "fastfetch";
+        neofetch = "fastfetch";
+        helix = "hx";
+        lg = "lazygit";
+        nix-list = "sudo nix-env --list-generations --profile /nix/var/nix/profiles/system";
+        nix-gc = "sudo nix-collect-garbage -d";
+      };
     };
 
     programs.starship = {
