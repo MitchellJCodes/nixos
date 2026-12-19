@@ -321,7 +321,6 @@ in {
           "demencia89/androidconnect".hide_when_disconnected = true;
 
           "muhammadessam/umbriel-monitor-control" = {
-            config_path = "~/.config/umbriel/cfg/outputs.toml";
             panel_layer = "overlay";
           };
 
