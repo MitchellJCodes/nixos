@@ -104,14 +104,6 @@
       hyphenDicts.en_US
     ];
 
-    programs.direnv = {
-      enable = true;
-      nix-direnv.enable = true;
-      enableBashIntegration = true;
-      enableNushellIntegration = true;
-      enableFishIntegration = true;
-    };
-
     programs.neovim = {
       enable = true;
       viAlias = true;
