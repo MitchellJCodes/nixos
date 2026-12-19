@@ -1,9 +1,8 @@
 {inputs, ...}: {
-  imports = [
-    inputs.umbriel.nixosModules.default
-  ];
-
   flake.modules.nixos.umbriel = {
+    imports = [
+      inputs.umbriel.nixosModules.default
+    ];
     nix.settings = {
       extra-substituters = [
         "https://noctalia.cachix.org"
