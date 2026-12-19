@@ -15,6 +15,9 @@
   };
 
   flake.modules.homeManager.umbriel = {...}: {
+    imports = [
+      inputs.umbriel.nixosModules.default
+    ];
     programs.umbriel = {
       enable = true;
 
