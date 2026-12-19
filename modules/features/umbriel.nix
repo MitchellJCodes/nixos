@@ -1,4 +1,7 @@
 {inputs, ...}: {
+  imports = [
+    inputs.umbriel.homeModules.default
+  ];
   flake.modules.homeManager.umbriel = {...}: {
     imports = [
       inputs.umbriel.homeModules.default
