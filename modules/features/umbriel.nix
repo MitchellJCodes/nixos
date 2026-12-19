@@ -14,7 +14,7 @@
     };
   };
 
-  flake.modules.homeManager.umbriel = {pkgs, ...}: {
+  flake.modules.homeManager.umbriel = {...}: {
     programs.umbriel = {
       enable = true;
 
