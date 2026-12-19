@@ -12,7 +12,6 @@
       "btop/btop.conf".source = ../../home-files/.config/btop/btop.conf;
       "fastfetch/config.jsonc".source = ../../home-files/.config/fastfetch/config.jsonc;
       "foot/foot.ini".source = ../../home-files/.config/foot/foot.ini;
-      "ghostty/config".source = ../../home-files/.config/ghostty/config;
       "helix/config.toml".source = ../../home-files/.config/helix/config.toml;
       "helix/languages.toml".source = ../../home-files/.config/helix/languages.toml;
       "kitty/kitty.conf".source = ../../home-files/.config/kitty/kitty.conf;

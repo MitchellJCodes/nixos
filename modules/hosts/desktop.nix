@@ -52,6 +52,7 @@ in {
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.writable-app-state
             config.flake.modules.homeManager.gtk
+            config.flake.modules.homeManager.ghostty
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
