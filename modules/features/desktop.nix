@@ -69,6 +69,10 @@
     # XDG portals
     xdg.portal = {
       enable = true;
+      config.common.default = [
+        "umbriel"
+        "*"
+      ];
     };
   };
 }
