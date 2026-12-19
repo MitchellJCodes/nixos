@@ -69,11 +69,11 @@ $env.config.completions.external.completer = $external_completer
 
 
 # Direnv
-use std/config *
 
 # Initialize the PWD hook if it doesn't exist
-$env.config.hooks.env_change.PWD =
+$env.config.hooks.env_change.PWD = (
     $env.config.hooks.env_change.PWD? | default []
+)
 
 # Add direnv integration
 $env.config.hooks.env_change.PWD ++= [{||
@@ -84,8 +84,5 @@ $env.config.hooks.env_change.PWD ++= [{||
     direnv export json
         | from json
         | default {}
-        | update cells --columns [ PATH ] {
-            do (env-conversions).path.from_string $in
-        }
         | load-env
 }]
