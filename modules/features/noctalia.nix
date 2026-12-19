@@ -168,7 +168,6 @@ in {
       inputs.noctalia.nixosModules.default
     ];
     programs.noctalia.enable = true;
-    recommendedServices.enable = true;
   };
 
   flake.modules.homeManager.noctalia = {...}: {
