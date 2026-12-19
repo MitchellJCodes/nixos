@@ -167,7 +167,10 @@ in {
     imports = [
       inputs.noctalia.nixosModules.default
     ];
-    # programs.noctalia.enable = true;
+    programs.noctalia = {
+      enable = true;
+      systemd.enable = true;
+    };
   };
 
   flake.modules.homeManager.noctalia = {...}: {
@@ -176,8 +179,8 @@ in {
     ];
 
     programs.noctalia = {
-      enable = true;
-      systemd.enable = true;
+      # enable = true;
+      # systemd.enable = true;
 
       settings = {
         audio = {
