@@ -9,7 +9,7 @@
       initialPassword = "temp";
       description = username;
 
-      shell = pkgs.fish;
+      shell = pkgs.nushell;
 
       extraGroups = [
         "networkmanager"
