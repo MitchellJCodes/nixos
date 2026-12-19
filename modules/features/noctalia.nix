@@ -335,7 +335,6 @@ in {
           "prponkshe/umbriel-displays" = {
             advanced_layer = "overlay";
             arrange_layer = "overlay";
-            outputs_path = "~/.config/umbriel/cfg/outputs.toml";
             panel_layer = "overlay";
             panel_placement = "floating";
             panel_position = "center";

@@ -7,7 +7,10 @@
       enable = true;
 
       settings = {
-        include.optional.files = ["noctalia.toml"];
+        include.optional.files = [
+          "noctalia.toml"
+          "outputs.toml"
+        ];
 
         animation = {
           enabled = true;
