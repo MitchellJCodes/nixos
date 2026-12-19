@@ -3,9 +3,9 @@
     programs.nix-search-tv = {
       enable = true;
       enableTelevisionIntegration = true;
-      home.packages = with pkgs; [
-        television
-      ];
     };
+    home.packages = with pkgs; [
+      television
+    ];
   };
 }
