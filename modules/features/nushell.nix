@@ -4,6 +4,11 @@
       enable = true;
       loadSessionVariables = true;
 
+      environmentVariables = {
+        EDITOR = "hx";
+        VISUAL = "hx";
+      };
+
       settings = {
         show_banner = false;
       };
