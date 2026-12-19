@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeModules.umbriel = {pkgs, ...}: {
+  flake.modules.homeManager.umbriel = {pkgs, ...}: {
     programs.umbriel = {
       enable = true;
 
