@@ -1,4 +1,4 @@
-{lib, ...}: {
+{...}: {
   flake.modules.homeManager.dotfiles = {lib, ...}: {
     home.username = lib.mkDefault "mitch";
     home.homeDirectory = lib.mkDefault "/home/mitch";
@@ -6,7 +6,6 @@
     xdg.enable = true;
 
     xdg.configFile = {
-      ".bashrc".source = ../../home-files/.config/.bashrc;
       "Thunar/uca.xml".source = ../../home-files/.config/Thunar/uca.xml;
       "alacritty/alacritty.toml".source = ../../home-files/.config/alacritty/alacritty.toml;
       "btop/btop.conf".source = ../../home-files/.config/btop/btop.conf;
@@ -14,16 +13,6 @@
       "foot/foot.ini".source = ../../home-files/.config/foot/foot.ini;
       "helix/config.toml".source = ../../home-files/.config/helix/config.toml;
       "helix/languages.toml".source = ../../home-files/.config/helix/languages.toml;
-      "kitty/kitty.conf".source = ../../home-files/.config/kitty/kitty.conf;
-      "niri/cfg/animation.kdl".source = ../../home-files/.config/niri/cfg/animation.kdl;
-      "niri/cfg/autostart.kdl".source = ../../home-files/.config/niri/cfg/autostart.kdl;
-      "niri/cfg/display.kdl".source = ../../home-files/.config/niri/cfg/display.kdl;
-      "niri/cfg/input.kdl".source = ../../home-files/.config/niri/cfg/input.kdl;
-      "niri/cfg/keybinds.kdl".source = ../../home-files/.config/niri/cfg/keybinds.kdl;
-      "niri/cfg/layout.kdl".source = ../../home-files/.config/niri/cfg/layout.kdl;
-      "niri/cfg/misc.kdl".source = ../../home-files/.config/niri/cfg/misc.kdl;
-      "niri/cfg/rules.kdl".source = ../../home-files/.config/niri/cfg/rules.kdl;
-      "niri/config.kdl".source = ../../home-files/.config/niri/config.kdl;
       "umbriel/cfg/animation.toml".source = ../../home-files/.config/umbriel/cfg/animation.toml;
       "umbriel/cfg/autostart.toml".source = ../../home-files/.config/umbriel/cfg/autostart.toml;
       "umbriel/cfg/display.toml".source = ../../home-files/.config/umbriel/cfg/display.toml;

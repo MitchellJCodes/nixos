@@ -4,11 +4,32 @@
       enable = true;
       loadSessionVariables = true;
 
-      configFile.source =
-        ../../home-files/.config/nushell/config.nu;
+      settings = {
+        show_banner = false;
+      };
 
-      envFile.source =
-        ../../home-files/.config/nushell/env.nu;
+      shellAliases = {
+        ff = "fastfetch";
+        neofetch = "fastfetch";
+        helix = "hx";
+        lg = "lazygit";
+        nix-list = "sudo nix-env --list-generations --profile /nix/var/nix/profiles/system";
+        nix-gc = "sudo nix-collect-garbage -d";
+      };
+
+      extraConfig = ''
+        # Alt+S: Toggle sudo
+        $env.config.keybindings ++= [{
+            name: toggle_sudo
+            modifier: alt
+            keycode: char_s
+            mode: [emacs vi_insert vi_normal]
+            event: {
+                send: executehostcommand
+                cmd: "let cmd = (commandline); commandline edit (if $cmd starts-with 'sudo ' { $cmd | str substring 5.. } else { 'sudo ' ++ $cmd });"
+            }
+        }]
+      '';
     };
 
     programs.starship = {
@@ -35,7 +56,9 @@
     };
 
     # Completions
-    programs.fish.enable = true;
-    programs.carapace.enable = true;
+    programs.carapace = {
+      enable = true;
+      enableNushellIntegration = true;
+    };
   };
 }
