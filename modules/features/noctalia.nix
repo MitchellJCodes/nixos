@@ -350,18 +350,34 @@ in {
           };
         };
 
-        plugins.enabled = [
-          "prponkshe/umbriel-displays"
-          "luochen1990/niri-ribbon"
-          "noctalia/umbriel-companion"
-          "noctalia/wallpaper_depth"
-          "noctalia/kaomoji"
-          "noctalia/translator"
-          "noctalia/mpvpaper"
-          "crian/screenshot-menu"
-          "nzlov/daily-wallpaper"
-          "demencia89/androidconnect"
-        ];
+        plugins = {
+          enabled = [
+            "prponkshe/umbriel-displays"
+            "luochen1990/niri-ribbon"
+            "noctalia/umbriel-companion"
+            "noctalia/wallpaper_depth"
+            "noctalia/kaomoji"
+            "noctalia/translator"
+            "noctalia/mpvpaper"
+            "crian/screenshot-menu"
+            "nzlov/daily-wallpaper"
+            "demencia89/androidconnect"
+          ];
+          source = [
+            {
+              name = "official";
+              kind = "path";
+              location = "${inputs.noctalia-plugins}";
+              enabled = true;
+            }
+            {
+              name = "community";
+              kind = "path";
+              location = "${inputs.noctalia-community-plugins}";
+              enabled = true;
+            }
+          ];
+        };
 
         shell = {
           launch_apps_as_systemd_services = true;
