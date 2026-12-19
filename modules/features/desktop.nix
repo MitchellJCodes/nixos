@@ -10,9 +10,7 @@
       enable32Bit = true;
     };
 
-    # Desktop / shell
-    programs.umbriel.enable = true;
-
+    # shell
     programs.noctalia = {
       enable = true;
       systemd.enable = true;
