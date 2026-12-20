@@ -256,10 +256,12 @@
                 variant = "default";
               }
               {
-                action = "hibernate";
+                label = "Hibernate";
+                glyph = "hibernate";
                 countdown_seconds = 0.0;
+                command = "systemctl hibernate";
+                action = "command";
                 enabled = true;
-                # glyph = "hibernate";
                 shortcut = "4";
                 variant = "default";
               }
