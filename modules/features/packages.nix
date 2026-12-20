@@ -10,7 +10,6 @@
       wl-clipboard
       file
       fastfetch
-      pywalfox-native
       git
       ripgrep
       ffmpeg
