@@ -9,9 +9,6 @@
       "alacritty/alacritty.toml".source = ../../home-files/.config/alacritty/alacritty.toml;
       "fastfetch/config.jsonc".source = ../../home-files/.config/fastfetch/config.jsonc;
       "foot/foot.ini".source = ../../home-files/.config/foot/foot.ini;
-      "yazi/keymap.toml".source = ../../home-files/.config/yazi/keymap.toml;
-      "yazi/theme.toml".source = ../../home-files/.config/yazi/theme.toml;
-      "yazi/yazi.toml".source = ../../home-files/.config/yazi/yazi.toml;
       "zed/settings.json".source = ../../home-files/.config/zed/settings.json;
       "zellij/config.kdl".source = ../../home-files/.config/zellij/config.kdl;
     };

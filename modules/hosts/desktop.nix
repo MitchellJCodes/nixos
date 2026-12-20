@@ -57,6 +57,7 @@ in {
             config.flake.modules.homeManager.direnv
             config.flake.modules.homeManager.btop
             config.flake.modules.homeManager.helix
+            config.flake.modules.homeManager.yazi
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv

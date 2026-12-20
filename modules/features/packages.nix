@@ -10,7 +10,6 @@
       tree-sitter
       wl-clipboard
       eza
-      yazi
       file
       fastfetch
       pywalfox-native
