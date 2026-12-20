@@ -57,29 +57,31 @@ in {
       description = "The primary interactive system user.";
     };
 
-    # NixOS user accounts
-    users.users =
-      lib.mapAttrs (name: user: {
-        isNormalUser = true;
-        description = user.description;
-        hashedPassword = user.hashedPassword;
-        shell = pkgs.${user.shell};
-        extraGroups = user.extraGroups;
-      })
-      users;
+    config = {
+      # NixOS user accounts
+      users.users =
+        lib.mapAttrs (name: user: {
+          isNormalUser = true;
+          description = user.description;
+          hashedPassword = user.hashedPassword;
+          shell = pkgs.${user.shell};
+          extraGroups = user.extraGroups;
+        })
+        users;
 
-    # Home Manager user configurations
-    home-manager.users =
-      lib.mapAttrs (name: user: {
-        imports = user.home.modules;
+      # Home Manager user configurations
+      home-manager.users =
+        lib.mapAttrs (name: user: {
+          imports = user.home.modules;
 
-        home = {
-          username = name;
-          homeDirectory = "/home/${name}";
-          stateVersion = user.home.stateVersion;
-        };
-        xdg.enable = true;
-      })
-      users;
+          home = {
+            username = name;
+            homeDirectory = "/home/${name}";
+            stateVersion = user.home.stateVersion;
+          };
+          xdg.enable = true;
+        })
+        users;
+    };
   };
 }
