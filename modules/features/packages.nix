@@ -10,7 +10,6 @@
       tree-sitter
       wl-clipboard
       eza
-      btop
       yazi
       file
       fastfetch

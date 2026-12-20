@@ -57,6 +57,8 @@ in {
             config.flake.modules.homeManager.writable-app-state
             config.flake.modules.homeManager.gtk
             config.flake.modules.homeManager.ghostty
+            config.flake.modules.homeManager.direnv
+            config.flake.modules.homeManager.btop
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
