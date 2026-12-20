@@ -1,168 +1,4 @@
-{...}: let
-  loginBoxSettings = {
-    background_color = "surface_container";
-    background_opacity = 0.88;
-    background_radius = 12.0;
-    center_password_text = false;
-    input_opacity = 1.0;
-    input_radius = 6.0;
-    layout = "regular";
-    show_caps_lock = true;
-    show_keyboard_layout = true;
-    show_login_button = true;
-    show_media = true;
-    show_media_controls = true;
-    show_password_reveal = true;
-    show_session_buttons = true;
-    show_unlock_hint = true;
-    show_weather = true;
-  };
-
-  loginBoxes = [
-    {
-      output = "DP-1";
-      width = 2560.0;
-      height = 1440.0;
-      cx = 1280.0;
-      cy = 1258.0;
-      boxWidth = 810.0;
-    }
-    {
-      output = "DP-2";
-      width = 1920.0;
-      height = 1080.0;
-      cx = 960.0;
-      cy = 898.0;
-      boxWidth = 810.0;
-    }
-    {
-      output = "DP-3";
-      width = 1920.0;
-      height = 1080.0;
-      cx = 960.0;
-      cy = 943.5;
-      boxWidth = 810.0;
-    }
-    {
-      output = "HDMI-A-1";
-      width = 3840.0;
-      height = 2160.0;
-      cx = 1920.0;
-      cy = 1887.0;
-      boxWidth = 810.0;
-    }
-    {
-      output = "WL-1";
-      width = 1600.0;
-      height = 1000.0;
-      cx = 800.0;
-      cy = 818.1820068359375;
-      boxWidth = 720.0;
-    }
-    {
-      output = "eDP-1";
-      width = 1600.0;
-      height = 1000.0;
-      cx = 800.4686279296875;
-      cy = 888.4723510742188;
-      boxWidth = 720.0;
-    }
-    {
-      output = "eDP-2";
-      width = 1600.0;
-      height = 1000.0;
-      cx = 800.4690551757812;
-      cy = 888.471923828125;
-      boxWidth = 720.0;
-    }
-    {
-      output = "winit";
-      width = 2502.0;
-      height = 1488.0;
-      cx = 1251.0;
-      cy = 1307.6964111328125;
-      boxWidth = 810.0;
-    }
-  ];
-
-  loginBoxWidgets = builtins.listToAttrs (map (w: {
-      name = "lockscreen-login-box@${w.output}";
-      value = {
-        box_height = 196.0;
-        box_width = w.boxWidth;
-        cx = w.cx;
-        cy = w.cy;
-        output = w.output;
-        placement_height = w.height;
-        placement_width = w.width;
-        rotation = 0.0;
-        type = "login_box";
-        settings = loginBoxSettings;
-      };
-    })
-    loginBoxes);
-
-  clockWidgets = {
-    "lockscreen-widget-0000000000000001" = {
-      box_height = 576.0;
-      box_width = 1152.0;
-      cx = 800.0;
-      cy = 410.0279846191406;
-      output = "eDP-2";
-      placement_height = 1000.0;
-      placement_width = 1600.0;
-      rotation = -0.0;
-      type = "clock";
-      settings = {
-        background = false;
-        clock_style = "digital";
-        font_family = "";
-      };
-    };
-
-    "lockscreen-widget-0000000000000002" = {
-      box_height = 768.0;
-      box_width = 1280.0;
-      cx = 1920.0;
-      cy = 984.0;
-      output = "HDMI-A-1";
-      placement_height = 2160.0;
-      placement_width = 3840.0;
-      rotation = -0.0;
-      type = "clock";
-      settings = {
-        background = false;
-        clock_style = "digital";
-      };
-    };
-
-    "lockscreen-widget-0000000000000003" = {
-      box_height = 560.0;
-      box_width = 1136.0;
-      cx = 800.4689331054688;
-      cy = 417.9174499511719;
-      output = "eDP-1";
-      placement_height = 1000.0;
-      placement_width = 1600.0;
-      rotation = 0.0;
-      type = "clock";
-      settings.background = false;
-    };
-
-    "lockscreen-widget-0000000000000004" = {
-      box_height = 448.0;
-      box_width = 1280.0;
-      cx = 960.0;
-      cy = 508.0000305175781;
-      output = "DP-3";
-      placement_height = 1080.0;
-      placement_width = 1920.0;
-      rotation = 0.0;
-      type = "clock";
-      settings.background = false;
-    };
-  };
-in {
+{...}: {
   flake.modules.homeManager.noctalia = {pkgs, ...}: {
     programs.noctalia = {
       enable = true;
@@ -272,6 +108,24 @@ in {
           allow_empty_password = true;
           blur_intensity = 0.7999999821186066;
           transition_duration = 600;
+        };
+        loginBoxSettings = {
+          background_color = "surface_container";
+          background_opacity = 0.88;
+          background_radius = 12.0;
+          center_password_text = false;
+          input_opacity = 1.0;
+          input_radius = 6.0;
+          layout = "regular";
+          show_caps_lock = true;
+          show_keyboard_layout = true;
+          show_login_button = true;
+          show_media = true;
+          show_media_controls = true;
+          show_password_reveal = true;
+          show_session_buttons = true;
+          show_unlock_hint = true;
+          show_weather = true;
         };
 
         lockscreen_widgets = {
