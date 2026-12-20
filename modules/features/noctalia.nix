@@ -8,7 +8,6 @@
         audio = {
           colorize_icons = false;
           enable_sounds = false;
-          nightlight.enabled = true;
         };
 
         bar.default = {
@@ -51,7 +50,6 @@
             major_interval = 4;
             visible = true;
           };
-          widget = {};
         };
 
         dock = {
@@ -135,7 +133,6 @@
           major_interval = 4;
           visible = true;
         };
-      };
 
       notification = {
         background_opacity = 0.5999999865889549;
@@ -448,6 +445,8 @@
           auto_locate = true;
           unit = "imperial";
         };
+
+        nightlight.enabled = true;
 
         widget = {
           active_window.colorize_icons = false;
