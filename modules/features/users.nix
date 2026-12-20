@@ -1,11 +1,32 @@
 {config, ...}: let
   inherit (config.flake.modules) homeManager;
 
+  sharedHomeModules = with homeManager; [
+    nushell
+    bash
+    umbriel
+    noctalia
+    luciole
+    wallpapers
+    cursor
+    gtk
+    qt
+    ghostty
+    direnv
+    btop
+    helix
+    yazi
+    zellij
+    librewolf
+    fastfetch
+    desktop-defaults
+    nix-search-tv
+  ];
+
   users = {
     mitch = {
       description = "Mitch";
-      hashedPassword = "$y$j9T$c2qdOdAuIagLV7/Li4a6l0$cbeFwvgVl4wBI0mmTiZYsvwFDteeku021WW.c7K8w72";
-
+      hashedPassword = "$y$j9T$gA1VLMyVjLTBg/mObqTTL/$3UtVQ/pFc637EPNRehTRxrHGPLIGPbmV.zKrM0O0VvA";
       shell = "nushell";
 
       extraGroups = [
@@ -17,31 +38,26 @@
         "video"
       ];
 
-      home = {
-        stateVersion = "26.05";
+      home.stateVersion = "26.05";
+      home.modules = sharedHomeModules;
+    };
 
-        modules = with homeManager; [
-          nushell
-          bash
-          umbriel
-          noctalia
-          luciole
-          wallpapers
-          cursor
-          gtk
-          qt
-          ghostty
-          direnv
-          btop
-          helix
-          yazi
-          zellij
-          librewolf
-          fastfetch
-          desktop-defaults
-          nix-search-tv
-        ];
-      };
+    guest = {
+      description = "Guest";
+      initialPassword = "guest";
+      shell = "nushell";
+
+      extraGroups = [
+        "networkmanager"
+        "video"
+        # "libvirtd"
+        # "kvm"
+        # "adbusers"
+        # "video"
+      ];
+
+      home.stateVersion = "26.05";
+      home.modules = sharedHomeModules;
     };
   };
 in {
