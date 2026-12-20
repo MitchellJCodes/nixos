@@ -35,8 +35,6 @@ in {
       config.flake.modules.nixos."desktop-swap"
 
       ./_hardware-configuration.nix
-
-      # Home Manager is part of the NixOS generation
       {
         home-manager = {
           useGlobalPkgs = true;
@@ -63,8 +61,6 @@ in {
             config.flake.modules.homeManager.librewolf
             config.flake.modules.homeManager.fastfetch
             config.flake.modules.homeManager.desktop-defaults
-
-            # Applications
             config.flake.modules.homeManager.nix-search-tv
           ];
         };
