@@ -54,6 +54,7 @@ in {
             config.flake.modules.homeManager.direnv
             config.flake.modules.homeManager.umbriel
             config.flake.modules.homeManager.noctalia
+            config.flake.modules.homeManager.luciole
             config.flake.modules.homeManager.wallpapers
             config.flake.modules.homeManager.gtk
             config.flake.modules.homeManager.ghostty
