@@ -25,7 +25,6 @@ in {
       config.flake.modules.nixos."cardwired"
       config.flake.modules.nixos."umbriel"
       config.flake.modules.nixos."android-connect"
-      config.flake.modules.nixos."desktop-defaults"
       config.flake.modules.nixos."fonts"
       config.flake.modules.nixos."gaming"
       config.flake.modules.nixos."retro-gaming"
@@ -66,6 +65,7 @@ in {
             config.flake.modules.homeManager.zellij
             config.flake.modules.homeManager.librewolf
             config.flake.modules.homeManager.fastfetch
+            config.flake.modules.homeManager.desktop-defaults
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
