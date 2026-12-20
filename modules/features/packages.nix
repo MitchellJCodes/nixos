@@ -23,15 +23,6 @@
       tldr
       sl
 
-      # File systems
-      btrfs-progs
-      e2fsprogs
-      xfsprogs
-      f2fs-tools
-      exfatprogs
-      ntfs3g
-      dosfstools
-
       # GUI Applications
       mpv
       jellyfin-desktop
