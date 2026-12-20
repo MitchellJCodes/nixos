@@ -8,9 +8,8 @@
       };
     };
   in {
-    programs.firefox = {
+    programs.librewolf = {
       enable = true;
-      package = pkgs.librewolf;
 
       policies = {
         ExtensionSettings = builtins.listToAttrs [
@@ -32,56 +31,135 @@
           # Hide YouTube Shorts
           (extension "{88ebde3a-4581-4c6b-8019-2a05a9e3e938}")
         ];
+      };
 
-        SearchEngines = {
-          Default = "DuckDuckGo No AI";
+      profiles.default = {
+        search = {
+          force = true;
+          default = "ddg-noai";
+          privateDefault = "ddg-noai";
 
-          Add = [
-            {
-              Name = "DuckDuckGo No AI";
-              URLTemplate = "https://noai.duckduckgo.com/?q={searchTerms}";
-              IconURL = "https://duckduckgo.com/favicon.ico";
-              Alias = "@ddg";
-            }
-            {
-              Name = "nixpkgs packages";
-              URLTemplate = "https://search.nixos.org/packages?query={searchTerms}";
-              IconURL = "https://wiki.nixos.org/favicon.ico";
-              Alias = "@np";
-            }
-            {
-              Name = "NixOS options";
-              URLTemplate = "https://search.nixos.org/options?query={searchTerms}";
-              IconURL = "https://wiki.nixos.org/favicon.ico";
-              Alias = "@no";
-            }
-            {
-              Name = "NixOS Wiki";
-              URLTemplate = "https://wiki.nixos.org/w/index.php?search={searchTerms}";
-              IconURL = "https://wiki.nixos.org/favicon.ico";
-              Alias = "@nw";
-            }
-            {
-              Name = "noogle";
-              URLTemplate = "https://noogle.dev/q?term={searchTerms}";
-              IconURL = "https://noogle.dev/favicon.ico";
-              Alias = "@ng";
-            }
-            {
-              Name = "Nix Software";
-              URLTemplate = "https://nixsoftware.org/en/packages?search={searchTerms}";
-              IconURL = "https://nixsoftware.org/favicon.ico";
-              Alias = "@ns";
-            }
+          order = [
+            "ddg-noai"
+            "nixpkgs"
+            "nixos-options"
+            "nixos-wiki"
+            "noogle"
+            "nix-software"
           ];
-        };
 
-        Preferences = {
-          "cookiebanners.service.mode.privateBrowsing" = 2;
-          "cookiebanners.service.mode" = 2;
+          engines = {
+            ddg-noai = {
+              name = "DuckDuckGo No AI";
+              urls = [
+                {
+                  template = "https://noai.duckduckgo.com/";
+                  params = [
+                    {
+                      name = "q";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+              iconMapObj."16" = "https://duckduckgo.com/favicon.ico";
+              definedAliases = ["@ddg"];
+            };
+
+            nixpkgs = {
+              name = "nixpkgs packages";
+              urls = [
+                {
+                  template = "https://search.nixos.org/packages";
+                  params = [
+                    {
+                      name = "query";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+              iconMapObj."16" = "https://wiki.nixos.org/favicon.ico";
+              definedAliases = ["@np"];
+            };
+
+            nixos-options = {
+              name = "NixOS options";
+              urls = [
+                {
+                  template = "https://search.nixos.org/options";
+                  params = [
+                    {
+                      name = "query";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+              iconMapObj."16" = "https://wiki.nixos.org/favicon.ico";
+              definedAliases = ["@no"];
+            };
+
+            nixos-wiki = {
+              name = "NixOS Wiki";
+              urls = [
+                {
+                  template = "https://wiki.nixos.org/w/index.php";
+                  params = [
+                    {
+                      name = "search";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+              iconMapObj."16" = "https://wiki.nixos.org/favicon.ico";
+              definedAliases = ["@nw"];
+            };
+
+            noogle = {
+              name = "noogle";
+              urls = [
+                {
+                  template = "https://noogle.dev/q";
+                  params = [
+                    {
+                      name = "term";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+              iconMapObj."16" = "https://noogle.dev/favicon.ico";
+              definedAliases = ["@ng"];
+            };
+
+            nix-software = {
+              name = "Nix Software";
+              urls = [
+                {
+                  template = "https://nixsoftware.org/en/packages";
+                  params = [
+                    {
+                      name = "search";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+              iconMapObj."16" = "https://nixsoftware.org/favicon.ico";
+              definedAliases = ["@ns"];
+            };
+          };
         };
       };
     };
+
+    programs.librewolf.settings = {
+      "cookiebanners.service.mode.privateBrowsing" = 2;
+      "cookiebanners.service.mode" = 2;
+    };
+
     home.packages = with pkgs; [
       pywalfox-native
     ];
