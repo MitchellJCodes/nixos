@@ -16,6 +16,7 @@ in {
       inputs.home-manager.nixosModules.default
 
       config.flake.modules.nixos."boot"
+      config.flake.modules.nixos."networking"
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."users"
@@ -34,7 +35,6 @@ in {
       config.flake.modules.nixos."services"
       config.flake.modules.nixos."desktop-swap"
 
-      config.flake.modules.nixos."desktop-networking"
       ./../../hardware/desktop/hardware-configuration.nix
 
       # Home Manager is part of the NixOS generation

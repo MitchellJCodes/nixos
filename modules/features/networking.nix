@@ -1,7 +1,7 @@
 {...}: {
-  flake.modules.nixos.desktop-networking = {...}: {
+  flake.modules.nixos.networking = {...}: {
     networking = {
-      hostName = "nixos-desktop";
+      hostName = "nixos-btw";
 
       networkmanager = {
         enable = true;
