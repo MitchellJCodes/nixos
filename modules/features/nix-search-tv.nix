@@ -4,8 +4,9 @@
       enable = true;
       enableTelevisionIntegration = true;
     };
-    home.packages = with pkgs; [
-      television
-    ];
+
+    programs.television.enable = true;
+
+    home.shellAliases.ns = "tv nix-search-tv";
   };
 }
