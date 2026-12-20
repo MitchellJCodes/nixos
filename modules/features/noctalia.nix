@@ -163,6 +163,12 @@
     };
   };
 in {
+  flake.modules.nixos.noctalia = {pkgs, ...}: {
+    programs.noctalia = {
+      enable = true;
+      systemd.enable = true;
+    };
+  };
   flake.modules.homeManager.noctalia = {pkgs, ...}: {
     programs.noctalia = {
       enable = true;
@@ -592,7 +598,7 @@ in {
         };
 
         wallpaper = {
-          directory = "/home/mitch/Pictures/Wallpapers";
+          directory = "~/Pictures/Wallpapers/";
           directory_dark = "";
           directory_light = "";
           transition_on_startup = true;
