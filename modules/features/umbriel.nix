@@ -3,7 +3,7 @@
     programs.umbriel.enable = true;
   };
 
-  flake.modules.homeManager.umbriel = {...}: {
+  flake.modules.homeManager.umbriel = {pkgs, ...}: {
     imports = [
       inputs.umbriel.homeModules.default
     ];
@@ -103,8 +103,6 @@
             "noctalia"
             "foot --server"
             "systemctl --user start app-com.mitchellh.ghostty.service"
-            "gsettings set org.gnome.desktop.interface icon-theme Papirus-Dark"
-            "gsettings set org.gnome.desktop.interface font-name 'Adwaita Sans 12'"
             "pywalfox install"
           ];
           show_cheatsheet = false;
@@ -714,27 +712,6 @@
             repeat = false;
           };
         };
-
-        # These monitor settings were in cfg/display.toml, but that file was
-        # commented out in your original config.toml include list. They are
-        # intentionally not active here, preserving the original behavior.
-        #
-        # outputs = {
-        #   "Samsung Electric Company LS27HG55x H4CL825037" = {
-        #     position = [ 0 0 ];
-        #     scale = 1;
-        #     vrr = "fullscreen";
-        #     hdr = "auto";
-        #     min_workspaces = 1;
-        #   };
-        #   "Thermotrex Corporation TL140ADXP02-0 Unknown" = {
-        #     position = [ 2560 160 ];
-        #     scale = 1.6;
-        #     vrr = "always";
-        #     hdr = "auto";
-        #     min_workspaces = 1;
-        #   };
-        # };
 
         window_rule = [
           {
