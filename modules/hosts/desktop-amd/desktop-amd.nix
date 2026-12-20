@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosConfigurations.amd = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.desktop-amd = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
     specialArgs = {inherit inputs;};
@@ -16,6 +16,7 @@
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."users"
+      config.flake.modules.nixos."nushell"
       config.flake.modules.nixos."cardwired"
       config.flake.modules.nixos."umbriel"
       config.flake.modules.nixos."android-connect"
