@@ -20,7 +20,6 @@
 
     # GNOME services used by desktop applications
     services.gnome.gnome-keyring.enable = true;
-    programs.dconf.enable = true;
 
     # AppImage
     programs.appimage = {
