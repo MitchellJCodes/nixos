@@ -1,5 +1,5 @@
 {...}: {
-  flake.module.homeManager.zellij = {...}: {
+  flake.modules.homeManager.zellij = {...}: {
     programs.zellij = {
       enable = true;
 
