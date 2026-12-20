@@ -1,22 +1,4 @@
 {inputs, ...}: {
-  flake.modules.nixos.umbriel = {...}: {
-    programs.umbriel.enable = true;
-
-    # Enable OpenGL
-    hardware.graphics = {
-      enable = true;
-      enable32Bit = true;
-    };
-
-    xdg.portal = {
-      enable = true;
-      config.common.default = [
-        "umbriel"
-        "*"
-      ];
-    };
-  };
-
   flake.modules.homeManager.umbriel = {pkgs, ...}: {
     imports = [
       inputs.umbriel.homeModules.default

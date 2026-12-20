@@ -1,7 +1,4 @@
 {...}: {
-  flake.modules.nixos.nushell = {pkgs, ...}: {
-    programs.nushell.enable = true;
-  };
   flake.modules.homeManager.nushell = {pkgs, ...}: {
     programs.nushell = {
       enable = true;
