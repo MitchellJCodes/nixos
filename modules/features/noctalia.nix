@@ -228,44 +228,57 @@
             region_modifier = "super";
           };
 
-          session.actions = [
-            {
-              action = "lock";
-              countdown_seconds = 0.0;
-              enabled = true;
-              shortcut = "1";
-              variant = "default";
-            }
-            {
-              action = "logout";
-              countdown_seconds = 0.0;
-              enabled = true;
-              shortcut = "2";
-              variant = "default";
-            }
-            {
-              action = "lock_and_suspend";
-              countdown_seconds = 0.0;
-              enabled = true;
-              glyph = "suspend";
-              shortcut = "3";
-              variant = "default";
-            }
-            {
-              action = "reboot";
-              countdown_seconds = 0.0;
-              enabled = true;
-              shortcut = "4";
-              variant = "default";
-            }
-            {
-              action = "shutdown";
-              countdown_seconds = 0.0;
-              enabled = true;
-              shortcut = "5";
-              variant = "destructive";
-            }
-          ];
+          session = {
+            grid = true;
+            grid_culumns = 3;
+
+            actions = [
+              {
+                action = "lock";
+                countdown_seconds = 0.0;
+                enabled = true;
+                shortcut = "1";
+                variant = "default";
+              }
+              {
+                action = "logout";
+                countdown_seconds = 0.0;
+                enabled = true;
+                shortcut = "2";
+                variant = "default";
+              }
+              {
+                action = "lock_and_suspend";
+                countdown_seconds = 0.0;
+                enabled = true;
+                # glyph = "suspend";
+                shortcut = "3";
+                variant = "default";
+              }
+              {
+                action = "hibernate";
+                countdown_seconds = 0.0;
+                enabled = true;
+                # glyph = "hibernate";
+                shortcut = "4";
+                variant = "default";
+              }
+              {
+                action = "reboot";
+                countdown_seconds = 0.0;
+                enabled = true;
+                shortcut = "5";
+                variant = "default";
+              }
+              {
+                action = "shutdown";
+                countdown_seconds = 0.0;
+                enabled = true;
+                shortcut = "6";
+                variant = "destructive";
+              }
+            ];
+          };
 
           window_switcher = {
             colorize_icons = false;
@@ -281,8 +294,6 @@
 
         theme = {
           builtin = "Noctalia";
-          community_palette = "ADW";
-          custom_palette = "11-0-night-mc";
           mode = "auto";
           source = "wallpaper";
           wallpaper_scheme = "m3-content";
