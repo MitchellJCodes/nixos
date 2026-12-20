@@ -1,4 +1,4 @@
-{inputs, ...}: let
+{...}: let
   loginBoxSettings = {
     background_color = "surface_container";
     background_opacity = 0.88;
@@ -348,20 +348,6 @@ in {
             "crian/screenshot-menu"
             "nzlov/daily-wallpaper"
             "demencia89/androidconnect"
-          ];
-          source = [
-            {
-              name = "official";
-              kind = "path";
-              location = "${inputs.noctalia-plugins}";
-              enabled = true;
-            }
-            {
-              name = "community";
-              kind = "path";
-              location = "${inputs.noctalia-community-plugins}";
-              enabled = true;
-            }
           ];
         };
 
