@@ -159,7 +159,7 @@
             video_codec = "av1";
           };
 
-          "noctalia/wallhaven".download_dir = "/home/mitch/.config/wallpapers";
+          "noctalia/wallhaven".download_dir = "~/Pictures/wallpapers/";
 
           "prponkshe/umbriel-displays" = {
             advanced_layer = "overlay";
@@ -167,6 +167,10 @@
             panel_layer = "overlay";
             panel_placement = "floating";
             panel_position = "center";
+          };
+
+          "nzlov/daily-wallpaper" = {
+            wallpaper_dir = "~/Pictures/Wallpapers";
           };
         };
 
@@ -188,7 +192,7 @@
         shell = {
           launch_apps_as_systemd_services = true;
           app_icon_color = "primary";
-          avatar_path = "/home/mitch/Pictures/.face.png";
+          avatar_path = "~/Pictures/.face.png";
           corner_radius_scale = 2.0;
           font_family = "Adwaita Sans";
           password_style = "random";
