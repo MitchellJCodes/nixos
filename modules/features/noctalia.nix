@@ -193,7 +193,7 @@ in {
           capsule_group = [];
           end = [
             "tray"
-            "bar_2"
+            "android-connect"
             "notifications"
             "volume"
             "brightness"
@@ -207,8 +207,8 @@ in {
           radius_top_right = 0;
           start = [
             "workspaces"
-            "bar"
             "ribbon"
+            "umbriel-companion"
           ];
         };
 
@@ -634,7 +634,7 @@ in {
         widget = {
           active_window.colorize_icons = false;
 
-          widget = {
+          umbriel-companion = {
             type = "noctalia/umbriel-companion:bar";
           };
 
