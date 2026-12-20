@@ -8,6 +8,21 @@
       AllowSuspendThenHibernate = true;
     };
 
+    # Hardware / power
+    hardware.bluetooth.enable = true;
+    hardware.i2c.enable = true;
+    services.upower.enable = true;
+    services.power-profiles-daemon.enable = true;
+
+    # Automatically switch power profiles based on AC/battery state
+    services.udev.extraRules = ''
+      # AC connected: balanced
+      ACTION=="change", SUBSYSTEM=="power_supply", ATTR{type}=="Mains", ENV{POWER_SUPPLY_ONLINE}=="1", RUN+="${pkgs.power-profiles-daemon}/bin/powerprofilesctl set balanced"
+
+      # AC disconnected: power saver
+      ACTION=="change", SUBSYSTEM=="power_supply", ATTR{type}=="Mains", ENV{POWER_SUPPLY_ONLINE}=="0", RUN+="${pkgs.power-profiles-daemon}/bin/powerprofilesctl set power-saver"
+    '';
+
     # Printing
     services.printing = {
       enable = true;
@@ -18,8 +33,15 @@
     services.gvfs.enable = true;
     services.udisks2.enable = true;
 
-    # GNOME services used by desktop applications
+    # Security
     services.gnome.gnome-keyring.enable = true;
+    security = {
+      polkit.enable = true;
+      pam.services = {
+        login.enableGnomeKeyring = true;
+        greetd.enableGnomeKeyring = true;
+      };
+    };
 
     # AppImage
     programs.appimage = {
@@ -40,6 +62,12 @@
       "nix-command"
       "flakes"
     ];
+
+    # X11 keyboard configuration
+    services.xserver.xkb = {
+      layout = "us";
+      variant = "";
+    };
 
     # Timezone and Locale
     time.timeZone = "America/New_York";

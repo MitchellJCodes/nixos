@@ -45,10 +45,8 @@
       hyphen
       hyphenDicts.en_US
     ];
-
     programs.lazygit.enable = true;
-
-    # OBS-Studio
+    programs.kdeconnect.enable = true;
     programs.obs-studio = {
       enable = true;
 
@@ -59,8 +57,6 @@
         obs-vkcapture
       ];
     };
-
-    # GSR-UI
     programs.gpu-screen-recorder = {
       enable = true;
       ui.enable = true; # For overlay
