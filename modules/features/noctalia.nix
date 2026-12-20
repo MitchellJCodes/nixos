@@ -500,14 +500,17 @@
       };
     };
 
-    # AndroidConnect
     home.packages = with pkgs; [
+      # AndroidConnect
       android-tools
       scrcpy
       psmisc
       qrencode
       sshfs
       python3
+
+      # Theme
+      mpvpaper
     ];
   };
 }
