@@ -207,8 +207,8 @@ in {
           radius_top_right = 0;
           start = [
             "workspaces"
-            "ribbon"
             "umbriel-companion"
+            "ribbon"
           ];
         };
 
