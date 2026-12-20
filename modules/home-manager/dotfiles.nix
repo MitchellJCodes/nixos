@@ -7,7 +7,6 @@
 
     xdg.configFile = {
       "fastfetch/config.jsonc".source = ../../home-files/.config/fastfetch/config.jsonc;
-      "zed/settings.json".source = ../../home-files/.config/zed/settings.json;
       "zellij/config.kdl".source = ../../home-files/.config/zellij/config.kdl;
     };
   };
