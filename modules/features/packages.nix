@@ -7,9 +7,7 @@
     # General Packages
     environment.systemPackages = with pkgs; [
       # CLI
-      tree-sitter
       wl-clipboard
-      eza
       file
       fastfetch
       pywalfox-native
@@ -21,13 +19,8 @@
       poppler
       fd
       fzf
-      resvg
-      imagemagick
-      xdg-user-dirs
-      glib
       bat
       tldr
-      ddcutil
       sl
 
       # File systems
@@ -39,13 +32,7 @@
       ntfs3g
       dosfstools
 
-      # Theme
-      bibata-cursors
-      papirus-icon-theme
-      adw-gtk3
-      mpvpaper
-
-      # Applications
+      # GUI Applications
       mpv
       jellyfin-desktop
       snapshot
@@ -70,12 +57,6 @@
       hyphen
       hyphenDicts.en_US
     ];
-
-    programs.neovim = {
-      enable = true;
-      viAlias = true;
-      vimAlias = true;
-    };
 
     programs.lazygit.enable = true;
 
