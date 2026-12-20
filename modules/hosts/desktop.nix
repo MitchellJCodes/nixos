@@ -25,7 +25,6 @@ in {
       config.flake.modules.nixos."desktop"
       config.flake.modules.nixos."desktop-defaults"
       config.flake.modules.nixos."fonts"
-      config.flake.modules.nixos."librewolf"
       config.flake.modules.nixos."gaming"
       config.flake.modules.nixos."packages"
       config.flake.modules.nixos."thunderbird"
@@ -61,6 +60,7 @@ in {
             config.flake.modules.homeManager.helix
             config.flake.modules.homeManager.yazi
             config.flake.modules.homeManager.zellij
+            config.flake.modules.homeManager.librewolf
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
