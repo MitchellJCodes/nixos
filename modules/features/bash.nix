@@ -1,8 +1,6 @@
 {...}: {
   flake.modules.nixos.bash = {pkgs, ...}: {
-    environment.shells = [
-      pkgs.bashInteractive
-    ];
+    programs.bash.enable = true;
   };
   flake.modules.homeManager.bash = {pkgs, ...}: {
     programs.bash = {
