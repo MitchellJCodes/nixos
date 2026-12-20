@@ -54,14 +54,13 @@ in {
             config.flake.modules.homeManager.luciole
             config.flake.modules.homeManager.wallpapers
             config.flake.modules.homeManager.gtk
+            config.flake.modules.homeManager.qt
             config.flake.modules.homeManager.ghostty
             config.flake.modules.homeManager.direnv
             config.flake.modules.homeManager.btop
             config.flake.modules.homeManager.helix
             config.flake.modules.homeManager.yazi
             config.flake.modules.homeManager.zellij
-            config.flake.modules.homeManager.gtk
-            config.flake.modules.homeManager.qt
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
