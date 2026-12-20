@@ -15,8 +15,6 @@
       ripgrep
       ffmpeg
       _7zz
-      jq
-      poppler
       fd
       fzf
       bat
