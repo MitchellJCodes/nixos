@@ -163,12 +163,6 @@
     };
   };
 in {
-  flake.modules.nixos.noctalia = {pkgs, ...}: {
-    programs.noctalia = {
-      enable = true;
-      systemd.enable = true;
-    };
-  };
   flake.modules.homeManager.noctalia = {pkgs, ...}: {
     programs.noctalia = {
       enable = true;
