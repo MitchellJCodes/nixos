@@ -393,7 +393,7 @@ in {
           telemetry_enabled = false;
           umbriel_audio_provider_enabled = true;
           umbriel_overview_close_on_launch_enabled = true;
-          umbriel_overview_type_to_launch_enabled = true;
+          umbriel_overview_type_to_launch_enabled = false;
 
           greeter_sync.auto_sync = true;
 
