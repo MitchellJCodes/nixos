@@ -39,6 +39,7 @@
       psmisc
       qrencode
       sshfs
+      python3
 
       # Formatters & lsp's
       prettier
