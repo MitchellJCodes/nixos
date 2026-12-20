@@ -4,7 +4,7 @@
       pkgs.bashInteractive
     ];
   };
-  flake.modules.homeManager.bash = {...}: {
+  flake.modules.homeManager.bash = {pkgs, ...}: {
     programs.bash = {
       enable = true;
 
@@ -43,5 +43,8 @@
       enable = true;
       enableBashIntegration = true;
     };
+    home.packages = with pkgs; [
+      eza
+    ];
   };
 }
