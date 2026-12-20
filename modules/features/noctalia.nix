@@ -511,6 +511,9 @@
 
       # Theme
       mpvpaper
+
+      # Brightness control
+      ddcutil
     ];
   };
 }
