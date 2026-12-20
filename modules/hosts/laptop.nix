@@ -15,6 +15,7 @@ in {
     modules = [
       inputs.home-manager.nixosModules.default
 
+      config.flake.modules.nixos."boot"
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."users"
@@ -35,7 +36,6 @@ in {
       config.flake.modules.nixos."nvidia-laptop"
       config.flake.modules.nixos."laptop-swap"
 
-      config.flake.modules.nixos."laptop-boot"
       config.flake.modules.nixos."laptop-networking"
       ./../../hardware/laptop/hardware-configuration.nix
 

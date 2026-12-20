@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.desktop-boot = {pkgs, ...}: {
+  flake.modules.nixos.boot = {pkgs, ...}: {
     boot = {
       # Filesystems
       supportedFilesystems = {
