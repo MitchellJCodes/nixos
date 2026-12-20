@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.librewolf = {pkgs, ...}: let
+  flake.modules.homeManager.librewolf = {pkgs, ...}: let
     extension = id: {
       name = id;
       value = {
@@ -13,7 +13,6 @@
       package = pkgs.librewolf;
 
       policies = {
-        # Extensions
         ExtensionSettings = builtins.listToAttrs [
           # uBlock Origin
           (extension "uBlock0@raymondhill.net")
@@ -32,11 +31,8 @@
 
           # Hide YouTube Shorts
           (extension "{88ebde3a-4581-4c6b-8019-2a05a9e3e938}")
-
-          # ...
         ];
 
-        # Search engines / URL aliases
         SearchEngines = {
           Default = "DuckDuckGo";
 
@@ -47,28 +43,24 @@
               IconURL = "https://wiki.nixos.org/favicon.ico";
               Alias = "@np";
             }
-
             {
               Name = "NixOS options";
               URLTemplate = "https://search.nixos.org/options?query={searchTerms}";
               IconURL = "https://wiki.nixos.org/favicon.ico";
               Alias = "@no";
             }
-
             {
               Name = "NixOS Wiki";
               URLTemplate = "https://wiki.nixos.org/w/index.php?search={searchTerms}";
               IconURL = "https://wiki.nixos.org/favicon.ico";
               Alias = "@nw";
             }
-
             {
               Name = "noogle";
               URLTemplate = "https://noogle.dev/q?term={searchTerms}";
               IconURL = "https://noogle.dev/favicon.ico";
               Alias = "@ng";
             }
-
             {
               Name = "Nix Software";
               URLTemplate = "https://nixsoftware.org/en/packages?search={searchTerms}";
@@ -79,12 +71,10 @@
         };
 
         Preferences = {
-          "cookiebanners.service.mode.privateBrowsing" = 2; # Block cookie banners in private browsing
-          "cookiebanners.service.mode" = 2; # Block cookie banners
+          "cookiebanners.service.mode.privateBrowsing" = 2;
+          "cookiebanners.service.mode" = 2;
         };
       };
     };
-
-    environment.etc."firefox/policies/policies.json".target = "librewolf/policies/policies.json";
   };
 }
