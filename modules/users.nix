@@ -18,6 +18,7 @@
     yazi
     zellij
     librewolf
+    thunderbird
     fastfetch
     desktop-defaults
     nix-search-tv

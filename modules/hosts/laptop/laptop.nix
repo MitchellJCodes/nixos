@@ -24,7 +24,6 @@
       config.flake.modules.nixos."gaming"
       config.flake.modules.nixos."retro-gaming"
       config.flake.modules.nixos."packages"
-      config.flake.modules.nixos."thunderbird"
       config.flake.modules.nixos."virt-manager"
       config.flake.modules.nixos."howdy"
       config.flake.modules.nixos."services"
