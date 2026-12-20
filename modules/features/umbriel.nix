@@ -1,6 +1,6 @@
 {inputs, ...}: {
   flake.modules.nixos.umbriel = {...}: {
-    programs.umbriel.enable = true;
+    # programs.umbriel.enable = true;
   };
 
   flake.modules.homeManager.umbriel = {...}: {
