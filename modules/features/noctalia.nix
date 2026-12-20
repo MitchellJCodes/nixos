@@ -525,12 +525,6 @@
     pkgs,
     ...
   }: {
-    # Desktop authentication / connectivity
-    users.users.mitch.extraGroups = [
-      "adbusers"
-      "video"
-    ];
-
     # V4L2 loopback for AndroidConnect / scrcpy
     boot.extraModulePackages = with config.boot.kernelPackages; [
       v4l2loopback

@@ -2,7 +2,6 @@
   flake.modules.nixos.virt-manager = {
     config,
     pkgs,
-    username,
     ...
   }: {
     # Virtualizaton
@@ -56,15 +55,7 @@
       virtiofsd
     ];
 
-    # User Permissions
-    users.users.${username}.extraGroups = [
-      "libvirtd"
-      "kvm"
-    ];
-
-    # Optional Features
-
-    # Better USB support
+    # USB support
     services.udev.packages = [
       pkgs.libvirt
     ];

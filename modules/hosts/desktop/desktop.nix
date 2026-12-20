@@ -2,15 +2,11 @@
   config,
   inputs,
   ...
-}: let
-  username = "mitch";
-in {
+}: {
   flake.nixosConfigurations.desktop = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
-    specialArgs = {
-      inherit inputs username;
-    };
+    specialArgs = {inherit inputs;};
 
     modules = [
       inputs.home-manager.nixosModules.default
@@ -35,37 +31,6 @@ in {
       config.flake.modules.nixos."desktop-swap"
 
       ./_hardware-configuration.nix
-      {
-        home-manager = {
-          useGlobalPkgs = true;
-          useUserPackages = true;
-          backupFileExtension = "hm-bak";
-
-          users.mitch.imports = [
-            config.flake.modules.homeManager.dotfiles
-            config.flake.modules.homeManager.nushell
-            config.flake.modules.homeManager.bash
-            config.flake.modules.homeManager.umbriel
-            config.flake.modules.homeManager.noctalia
-            config.flake.modules.homeManager.luciole
-            config.flake.modules.homeManager.wallpapers
-            config.flake.modules.homeManager.cursor
-            config.flake.modules.homeManager.gtk
-            config.flake.modules.homeManager.qt
-            config.flake.modules.homeManager.ghostty
-            config.flake.modules.homeManager.direnv
-            config.flake.modules.homeManager.btop
-            config.flake.modules.homeManager.helix
-            config.flake.modules.homeManager.yazi
-            config.flake.modules.homeManager.zellij
-            config.flake.modules.homeManager.librewolf
-            config.flake.modules.homeManager.fastfetch
-            config.flake.modules.homeManager.desktop-defaults
-            config.flake.modules.homeManager.nix-search-tv
-          ];
-        };
-      }
-
       {
         system.stateVersion = "26.05";
         nixpkgs.hostPlatform = "x86_64-linux";

@@ -1,13 +1,13 @@
 {...}: {
   flake.modules.nixos.greeter = {
+    config,
     pkgs,
-    username,
     ...
   }: {
     services.displayManager.noctalia-greeter = {
       enable = true;
 
-      passwordlessSyncUsers = [username];
+      passwordlessSyncUsers = [config.my.primaryUser];
 
       extraArgs = [];
 
@@ -36,7 +36,7 @@
 
     services.greetd.settings.initial_session = {
       command = "start-umbriel";
-      user = username;
+      user = config.my.primaryUser;
     };
   };
 }
