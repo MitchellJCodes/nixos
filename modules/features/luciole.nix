@@ -1,7 +1,7 @@
 {inputs, ...}: {
   flake.modules.homeManager.luciole = {...}: {
     imports = [
-      inputs.luciole.homeManager.default
+      inputs.luciole.homeModules.default
     ];
 
     programs.luciole = {
