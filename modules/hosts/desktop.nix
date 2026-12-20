@@ -60,6 +60,8 @@ in {
             config.flake.modules.homeManager.helix
             config.flake.modules.homeManager.yazi
             config.flake.modules.homeManager.zellij
+            config.flake.modules.homeManager.gtk
+            config.flake.modules.homeManager.qt
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
