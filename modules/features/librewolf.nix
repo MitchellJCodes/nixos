@@ -34,9 +34,15 @@
         ];
 
         SearchEngines = {
-          Default = "DuckDuckGo";
+          Default = "DuckDuckGo No AI";
 
           Add = [
+            {
+              Name = "DuckDuckGo No AI";
+              URLTemplate = "https://noai.duckduckgo.com/?q={searchTerms}";
+              IconURL = "https://duckduckgo.com/favicon.ico";
+              Alias = "@ddg";
+            }
             {
               Name = "nixpkgs packages";
               URLTemplate = "https://search.nixos.org/packages?query={searchTerms}";
