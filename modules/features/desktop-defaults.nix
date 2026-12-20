@@ -1,6 +1,6 @@
 {...}: {
-  flake.modules.nixos.desktop-defaults = {...}: {
-    xdg.mime = {
+  flake.modules.homeManager.desktop-defaults = {...}: {
+    xdg.mimeApps = {
       enable = true;
       defaultApplications = {
         # Browser
@@ -33,23 +33,23 @@
         "video/*" = "mpv.desktop";
 
         # Audio
-        "application/x-ogg" = "org.gnome.Rhythmbox3.desktop";
-        "application/ogg" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-vorbis+ogg" = "org.gnome.Rhythmbox3.desktop";
-        "audio/vorbis" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-vorbis" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-scpls" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-mp3" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-mpeg" = "org.gnome.Rhythmbox3.desktop";
-        "audio/mpeg" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-mpegurl" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-flac" = "org.gnome.Rhythmbox3.desktop";
-        "audio/mp4" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-it" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-mod" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-s3m" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-stm" = "org.gnome.Rhythmbox3.desktop";
-        "audio/x-xm" = "org.gnome.Rhythmbox3.desktop";
+        "application/x-ogg" = "quodlibet.desktop";
+        "application/ogg" = "quodlibet.desktop";
+        "audio/x-vorbis+ogg" = "quodlibet.desktop";
+        "audio/vorbis" = "quodlibet.desktop";
+        "audio/x-vorbis" = "quodlibet.desktop";
+        "audio/x-scpls" = "quodlibet.desktop";
+        "audio/x-mp3" = "quodlibet.desktop";
+        "audio/x-mpeg" = "quodlibet.desktop";
+        "audio/mpeg" = "quodlibet.desktop";
+        "audio/x-mpegurl" = "quodlibet.desktop";
+        "audio/x-flac" = "quodlibet.desktop";
+        "audio/mp4" = "quodlibet.desktop";
+        "audio/x-it" = "quodlibet.desktop";
+        "audio/x-mod" = "quodlibet.desktop";
+        "audio/x-s3m" = "quodlibet.desktop";
+        "audio/x-stm" = "quodlibet.desktop";
+        "audio/x-xm" = "quodlibet.desktop";
 
         # Archives
         "application/zip" = "xarchiver.desktop";
