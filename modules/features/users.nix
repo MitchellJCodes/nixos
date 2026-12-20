@@ -41,24 +41,6 @@
       home.stateVersion = "26.05";
       home.modules = sharedHomeModules;
     };
-
-    guest = {
-      description = "Guest";
-      hashedPassword = "$y$j9T$dnLyplmnBKGeWdaoKry11.$yxi84/cfVsx5V9CDlTHZyU.wEjB8ugXgtWvxcLkn3hD";
-      shell = "nushell";
-
-      extraGroups = [
-        "networkmanager"
-        "video"
-        # "libvirtd"
-        # "kvm"
-        # "adbusers"
-        # "video"
-      ];
-
-      home.stateVersion = "26.05";
-      home.modules = sharedHomeModules;
-    };
   };
 in {
   flake.modules.nixos.users = {
