@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosConfigurations.desktop = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.laptop-nvidia = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
     specialArgs = {inherit inputs;};
@@ -23,12 +23,14 @@
       config.flake.modules.nixos."android-connect"
       config.flake.modules.nixos."fonts"
       config.flake.modules.nixos."gaming"
+      config.flake.modules.nixos."retro-gaming"
       config.flake.modules.nixos."packages"
       config.flake.modules.nixos."thunderbird"
       config.flake.modules.nixos."virt-manager"
       config.flake.modules.nixos."howdy"
       config.flake.modules.nixos."services"
-      config.flake.modules.nixos."desktop-swap"
+      config.flake.modules.nixos."laptop-swap"
+      config.flake.modules.nixos."laptop-nvidia"
 
       ./_hardware-configuration.nix
       {
