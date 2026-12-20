@@ -4,7 +4,7 @@
       mkdir -p "$HOME/Pictures"
 
       if [ -d "${../../home-files/.config/wallpapers}" ]; then
-        cp -rn ${../../home-files/.config/wallpapers}/. "$HOME/Pictures/"
+        cp -rn ${../../home-files/.config/wallpapers}/. "$HOME/Pictures/Wallpapers/"
       fi
     '';
   };
