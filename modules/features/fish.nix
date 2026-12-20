@@ -21,7 +21,6 @@
       };
 
       interactiveShellInit = ''
-        set -gx EDITOR helix
         set -g fish_greeting
       '';
     };
@@ -53,6 +52,10 @@
     programs.carapace = {
       enable = true;
       enableFishIntegration = true;
+    };
+    home.sessionVariables = {
+      EDITOR = "hx";
+      VISUAL = "hx";
     };
   };
 }

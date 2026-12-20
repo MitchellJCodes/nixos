@@ -9,11 +9,6 @@
       enable = true;
       loadSessionVariables = true;
 
-      environmentVariables = {
-        EDITOR = "hx";
-        VISUAL = "hx";
-      };
-
       settings = {
         show_banner = false;
       };
@@ -68,6 +63,10 @@
     programs.carapace = {
       enable = true;
       enableNushellIntegration = true;
+    };
+    home.sessionVariables = {
+      EDITOR = "hx";
+      VISUAL = "hx";
     };
   };
 }
