@@ -4,9 +4,7 @@
     pkgs,
     ...
   }: {
-    # General Packages
     environment.systemPackages = with pkgs; [
-      # CLI
       wl-clipboard
       file
       fastfetch
@@ -20,7 +18,6 @@
       tldr
       sl
 
-      # GUI Applications
       mpv
       jellyfin-desktop
       snapshot
@@ -38,7 +35,6 @@
       seahorse
       btrfs-assistant
 
-      # Office
       libreoffice
       hunspell
       hunspellDicts.en_US
@@ -59,7 +55,7 @@
     };
     programs.gpu-screen-recorder = {
       enable = true;
-      ui.enable = true; # For overlay
+      ui.enable = true;
     };
   };
 }
