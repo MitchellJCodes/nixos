@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.btop = {pkgs, ...}: {
+  flake.modules.homeManager.btop = {pkgs, ...}: {
     programs.btop = {
       enable = true;
 
