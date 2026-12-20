@@ -62,7 +62,6 @@
       gearlever
       seahorse
       btrfs-assistant
-      luciole
 
       # Office
       libreoffice
