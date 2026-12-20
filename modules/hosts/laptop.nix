@@ -65,6 +65,7 @@ in {
             config.flake.modules.homeManager.yazi
             config.flake.modules.homeManager.zellij
             config.flake.modules.homeManager.librewolf
+            config.flake.modules.homeManager.fastfetch
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
