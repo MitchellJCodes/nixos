@@ -74,9 +74,5 @@
         "application/vnd.oasis.opendocument.presentation" = "impress.desktop";
       };
     };
-    home.sessionVariables = {
-      EDITOR = "hx";
-      VISUAL = "hx";
-    };
   };
 }
