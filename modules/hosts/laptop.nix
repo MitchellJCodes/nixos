@@ -21,6 +21,7 @@ in {
       config.flake.modules.nixos."bash"
       config.flake.modules.nixos."nushell"
       config.flake.modules.nixos."cardwired"
+      config.flake.modules.nixos."umbriel"
       config.flake.modules.nixos."desktop"
       config.flake.modules.nixos."desktop-defaults"
       config.flake.modules.nixos."fonts"
