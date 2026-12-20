@@ -8,6 +8,7 @@
         audio = {
           colorize_icons = false;
           enable_sounds = false;
+          nightlight.enabled = true;
         };
 
         bar.default = {
@@ -135,8 +136,6 @@
           visible = true;
         };
       };
-
-      nightlight.enabled = true;
 
       notification = {
         background_opacity = 0.5999999865889549;
