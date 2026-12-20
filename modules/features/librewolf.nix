@@ -158,6 +158,13 @@
     programs.librewolf.settings = {
       "cookiebanners.service.mode.privateBrowsing" = 2;
       "cookiebanners.service.mode" = 2;
+      "privacy.sanitize.sanitizeOnShutdown" = false;
+      "webgl.disabled" = false;
+      "privacy.resistFingerprinting" = false;
+      "sidebar.verticalTabs" = true;
+      "sidebar.expandOnHover" = true;
+      "browser.tabs.inTitlebar" = 0;
+      "browser.download.autohideButton" = true;
     };
 
     home.packages = with pkgs; [
