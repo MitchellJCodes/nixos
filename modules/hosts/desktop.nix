@@ -51,7 +51,7 @@ in {
             config.flake.modules.homeManager.bash
             config.flake.modules.homeManager.umbriel
             config.flake.modules.homeManager.noctalia
-            config.flake.modules.homeManager.writable-app-state
+            config.flake.modules.homeManager.wallpapers
             config.flake.modules.homeManager.gtk
             config.flake.modules.homeManager.ghostty
             config.flake.modules.homeManager.direnv
