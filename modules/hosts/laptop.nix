@@ -37,7 +37,7 @@ in {
 
       config.flake.modules.nixos."laptop-boot"
       config.flake.modules.nixos."laptop-networking"
-      ./../../hosts/laptop/hardware-configuration.nix
+      ./../../hardware/laptop/hardware-configuration.nix
 
       # Home Manager is part of the NixOS generation; no separate switch is needed.
       {

@@ -35,7 +35,7 @@ in {
 
       config.flake.modules.nixos."desktop-boot"
       config.flake.modules.nixos."desktop-networking"
-      ./../../hosts/desktop/hardware-configuration.nix
+      ./../../hardware/desktop/hardware-configuration.nix
 
       # Home Manager is part of the NixOS generation
       {
