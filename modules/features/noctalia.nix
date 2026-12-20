@@ -248,16 +248,17 @@
                 variant = "default";
               }
               {
+                label = "Sleep";
                 action = "lock_and_suspend";
                 countdown_seconds = 0.0;
                 enabled = true;
-                # glyph = "suspend";
+                glyph = "hibernate";
                 shortcut = "3";
                 variant = "default";
               }
               {
                 label = "Hibernate";
-                glyph = "hibernate";
+                glyph = "moon";
                 countdown_seconds = 0.0;
                 command = "systemctl hibernate";
                 action = "command";
