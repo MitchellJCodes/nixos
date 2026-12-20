@@ -44,7 +44,7 @@
 
     guest = {
       description = "Guest";
-      initialPassword = "guest";
+      hashedPassword = "$y$j9T$dnLyplmnBKGeWdaoKry11.$yxi84/cfVsx5V9CDlTHZyU.wEjB8ugXgtWvxcLkn3hD";
       shell = "nushell";
 
       extraGroups = [
