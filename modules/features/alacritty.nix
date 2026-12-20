@@ -1,7 +1,7 @@
 {...}: {
   flake.modules.homeManager.alacritty = {...}: {
     programs.alacritty = {
-      enable = false;
+      enable = true;
 
       settings = {
         window = {

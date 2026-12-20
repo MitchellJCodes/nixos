@@ -1,7 +1,7 @@
 {...}: {
   flake.modules.homeManager.foot = {...}: {
     programs.foot = {
-      enable = false;
+      enable = true;
 
       settings = {
         main = {
