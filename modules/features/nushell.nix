@@ -64,9 +64,5 @@
       enable = true;
       enableNushellIntegration = true;
     };
-    home.sessionVariables = {
-      EDITOR = "hx";
-      VISUAL = "hx";
-    };
   };
 }

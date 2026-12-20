@@ -47,10 +47,5 @@
     home.packages = with pkgs; [
       eza
     ];
-
-    home.sessionVariables = {
-      EDITOR = "hx";
-      VISUAL = "hx";
-    };
   };
 }

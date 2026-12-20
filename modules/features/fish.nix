@@ -53,9 +53,5 @@
       enable = true;
       enableFishIntegration = true;
     };
-    home.sessionVariables = {
-      EDITOR = "hx";
-      VISUAL = "hx";
-    };
   };
 }
