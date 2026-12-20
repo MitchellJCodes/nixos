@@ -5,7 +5,7 @@
 }: let
   username = "mitch";
 in {
-  flake.nixosConfigurations.laptop = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.desktop = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
     specialArgs = {
@@ -28,18 +28,16 @@ in {
       config.flake.modules.nixos."desktop-defaults"
       config.flake.modules.nixos."fonts"
       config.flake.modules.nixos."gaming"
-      config.flake.modules.nixos."retro-gaming"
       config.flake.modules.nixos."packages"
       config.flake.modules.nixos."thunderbird"
       config.flake.modules.nixos."virt-manager"
       config.flake.modules.nixos."howdy"
       config.flake.modules.nixos."services"
-      config.flake.modules.nixos."nvidia-laptop"
-      config.flake.modules.nixos."laptop-swap"
+      config.flake.modules.nixos."desktop-swap"
 
-      ./../../hardware/laptop/hardware-configuration.nix
+      ./_hardware-configuration.nix
 
-      # Home Manager is part of the NixOS generation; no separate switch is needed.
+      # Home Manager is part of the NixOS generation
       {
         home-manager = {
           useGlobalPkgs = true;
@@ -48,9 +46,8 @@ in {
 
           users.mitch.imports = [
             config.flake.modules.homeManager.dotfiles
-            config.flake.modules.homeManager.bash
             config.flake.modules.homeManager.nushell
-            config.flake.modules.homeManager.direnv
+            config.flake.modules.homeManager.bash
             config.flake.modules.homeManager.umbriel
             config.flake.modules.homeManager.noctalia
             config.flake.modules.homeManager.luciole
