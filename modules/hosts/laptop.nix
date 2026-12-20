@@ -61,6 +61,7 @@ in {
             config.flake.modules.homeManager.btop
             config.flake.modules.homeManager.helix
             config.flake.modules.homeManager.yazi
+            config.flake.modules.homeManager.zellij
 
             # Applications
             config.flake.modules.homeManager.nix-search-tv
