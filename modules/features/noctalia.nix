@@ -499,5 +499,15 @@
         };
       };
     };
+
+    # AndroidConnect
+    home.packages = with pkgs; [
+      android-tools
+      scrcpy
+      psmisc
+      qrencode
+      sshfs
+      python3
+    ];
   };
 }

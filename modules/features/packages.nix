@@ -30,14 +30,6 @@
       ddcutil
       sl
 
-      # AndroidConnect
-      android-tools
-      scrcpy
-      psmisc
-      qrencode
-      sshfs
-      python3
-
       # File systems
       btrfs-progs
       e2fsprogs
@@ -47,15 +39,10 @@
       ntfs3g
       dosfstools
 
-      # Terminal
-      # foot
-
       # Theme
       bibata-cursors
       papirus-icon-theme
       adw-gtk3
-      nwg-look
-      kdePackages.qt6ct
       mpvpaper
 
       # Applications
