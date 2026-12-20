@@ -109,9 +109,10 @@
           blur_intensity = 0.7999999821186066;
           transition_duration = 600;
         };
+
         loginBoxSettings = {
           background_color = "surface_container";
-          background_opacity = 0.88;
+          background_opacity = 0.80;
           background_radius = 12.0;
           center_password_text = false;
           input_opacity = 1.0;
@@ -128,123 +129,106 @@
           show_weather = true;
         };
 
-        lockscreen_widgets = {
-          enabled = true;
-          schema_version = 2;
+        grid = {
+          cell_size = 16;
+          major_interval = 4;
+          visible = true;
+        };
+      };
 
-          widget_order = [
-            "lockscreen-login-box@DP-1"
-            "lockscreen-login-box@DP-3"
-            "lockscreen-login-box@winit"
-            "lockscreen-login-box@WL-1"
-            "lockscreen-login-box@HDMI-A-1"
-            "lockscreen-login-box@eDP-1"
-            "lockscreen-login-box@eDP-2"
-            "lockscreen-widget-0000000000000001"
-            "lockscreen-widget-0000000000000002"
-            "lockscreen-widget-0000000000000003"
-            "lockscreen-widget-0000000000000004"
-            "lockscreen-login-box@DP-2"
-          ];
+      nightlight.enabled = true;
 
-          grid = {
-            cell_size = 16;
-            major_interval = 4;
-            visible = true;
-          };
+      notification = {
+        background_opacity = 0.5999999865889549;
+        colorize_icons = false;
+      };
 
-          widget = loginBoxWidgets // clockWidgets;
+      osd.background_opacity = 0.5999999865889549;
+
+      plugin_settings = {
+        "crian/screenshot-menu".panel_layer = "overlay";
+
+        "demencia89/androidconnect".hide_when_disconnected = true;
+
+        "muhammadessam/umbriel-monitor-control" = {
+          panel_layer = "overlay";
         };
 
-        nightlight.enabled = true;
+        "noctalia/screen_recorder" = {
+          audio_source = "both";
+          video_codec = "av1";
+        };
 
-        notification = {
-          background_opacity = 0.5999999865889549;
+        "noctalia/wallhaven".download_dir = "/home/mitch/.config/wallpapers";
+
+        "prponkshe/umbriel-displays" = {
+          advanced_layer = "overlay";
+          arrange_layer = "overlay";
+          panel_layer = "overlay";
+          panel_placement = "floating";
+          panel_position = "center";
+        };
+      };
+
+      plugins = {
+        enabled = [
+          "prponkshe/umbriel-displays"
+          "luochen1990/niri-ribbon"
+          "noctalia/umbriel-companion"
+          "noctalia/wallpaper_depth"
+          "noctalia/kaomoji"
+          "noctalia/translator"
+          "noctalia/mpvpaper"
+          "crian/screenshot-menu"
+          "nzlov/daily-wallpaper"
+          "demencia89/androidconnect"
+        ];
+      };
+
+      shell = {
+        launch_apps_as_systemd_services = true;
+        app_icon_color = "primary";
+        avatar_path = "/home/mitch/Pictures/.face.png";
+        corner_radius_scale = 2.0;
+        font_family = "Adwaita Sans";
+        password_style = "random";
+        polkit_agent = true;
+        polkit_colorize_icons = false;
+        screen_time_colorize_icons = false;
+        settings_window_translucent = true;
+        telemetry_enabled = false;
+        umbriel_audio_provider_enabled = true;
+        umbriel_overview_close_on_launch_enabled = true;
+        umbriel_overview_type_to_launch_enabled = false;
+
+        greeter_sync.auto_sync = true;
+
+        launcher = {
+          category_icons_only = true;
           colorize_icons = false;
+          layout = "simple";
         };
 
-        osd.background_opacity = 0.5999999865889549;
-
-        plugin_settings = {
-          "crian/screenshot-menu".panel_layer = "overlay";
-
-          "demencia89/androidconnect".hide_when_disconnected = true;
-
-          "muhammadessam/umbriel-monitor-control" = {
-            panel_layer = "overlay";
-          };
-
-          "noctalia/screen_recorder" = {
-            audio_source = "both";
-            video_codec = "av1";
-          };
-
-          "noctalia/wallhaven".download_dir = "/home/mitch/.config/wallpapers";
-
-          "prponkshe/umbriel-displays" = {
-            advanced_layer = "overlay";
-            arrange_layer = "overlay";
-            panel_layer = "overlay";
-            panel_placement = "floating";
-            panel_position = "center";
-          };
+        panel = {
+          open_near_click_control_center = true;
+          open_near_click_launcher = true;
+          session_placement = "floating";
+          session_position = "center";
+          transparency_mode = "glass";
         };
 
-        plugins = {
-          enabled = [
-            "prponkshe/umbriel-displays"
-            "luochen1990/niri-ribbon"
-            "noctalia/umbriel-companion"
-            "noctalia/wallpaper_depth"
-            "noctalia/kaomoji"
-            "noctalia/translator"
-            "noctalia/mpvpaper"
-            "crian/screenshot-menu"
-            "nzlov/daily-wallpaper"
-            "demencia89/androidconnect"
-          ];
+        screenshot = {
+          annotate = true;
+          confirm_region = true;
+          directory = "~/Pictures/Screenshots";
+          region_modifier = "super";
         };
 
-        shell = {
-          launch_apps_as_systemd_services = true;
-          app_icon_color = "primary";
-          avatar_path = "/home/mitch/Pictures/.face.png";
-          corner_radius_scale = 2.0;
-          font_family = "Adwaita Sans";
-          password_style = "random";
-          polkit_agent = true;
-          polkit_colorize_icons = false;
-          screen_time_colorize_icons = false;
-          settings_window_translucent = true;
-          telemetry_enabled = false;
-          umbriel_audio_provider_enabled = true;
-          umbriel_overview_close_on_launch_enabled = true;
-          umbriel_overview_type_to_launch_enabled = false;
+        session = {
+          grid = true;
+          grid_columns = 3;
 
-          greeter_sync.auto_sync = true;
-
-          launcher = {
-            category_icons_only = true;
-            colorize_icons = false;
-            layout = "simple";
-          };
-
-          panel = {
-            open_near_click_control_center = true;
-            open_near_click_launcher = true;
-            session_placement = "floating";
-            session_position = "center";
-            transparency_mode = "glass";
-          };
-
-          screenshot = {
-            annotate = true;
-            confirm_region = true;
-            directory = "~/Pictures/Screenshots";
-            region_modifier = "super";
-          };
-
-          session.actions = [
+          actions = [
             {
               action = "lock";
               countdown_seconds = 0.0;
@@ -268,17 +252,26 @@
               variant = "default";
             }
             {
+              action = "command";
+              countdown_seconds = 0.0;
+              enabled = true;
+              glyph = "hibernate";
+              command = "systemctl hibernate";
+              shortcut = "4";
+              variant = "default";
+            }
+            {
               action = "reboot";
               countdown_seconds = 0.0;
               enabled = true;
-              shortcut = "4";
+              shortcut = "5";
               variant = "default";
             }
             {
               action = "shutdown";
               countdown_seconds = 0.0;
               enabled = true;
-              shortcut = "5";
+              shortcut = "6";
               variant = "destructive";
             }
           ];
