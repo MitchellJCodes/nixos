@@ -15,7 +15,6 @@
       fastfetch
       pywalfox-native
       git
-      helix
       ripgrep
       ffmpeg
       _7zz
@@ -39,23 +38,6 @@
       qrencode
       sshfs
       python3
-
-      # Formatters & lsp's
-      prettier
-      alejandra
-      ruff
-      pyright
-      rustfmt
-      rust-analyzer
-      stylua
-      gofumpt
-      gopls
-      shfmt
-      taplo
-      clang-tools
-      nil
-      marksman
-      ltex-ls-plus
 
       # File systems
       btrfs-progs
