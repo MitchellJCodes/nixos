@@ -12,7 +12,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    umbriel.url = "github:noctalia-dev/umbriel/cachix";
+    luciole.url = "github:noctalia-dev/luciole";
+    umbriel.url = "github:noctalia-dev/umbriel";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree ./modules);
