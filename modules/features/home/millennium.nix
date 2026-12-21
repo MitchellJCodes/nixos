@@ -1,7 +1,7 @@
 {inputs, ...}: {
   flake.modules.homeManager.millennium = {pkgs, ...}: {
     imports = [
-      inputs.nixos-millennium.nixosModules.default
+      inputs.nixos-millennium.homeManager.default
     ];
     programs.steam.theme = pkgs.millenniumThemes.space;
 
