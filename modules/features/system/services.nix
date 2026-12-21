@@ -46,7 +46,7 @@
       enable = true;
       clean.enable = true;
       clean.extraArgs = "--keep-since 4d --keep 3";
-      flake = "github:mitchelljcodes/nixos/personal/";
+      flake = "github:mitchelljcodes/nixos/personal";
     };
     nixpkgs.config.allowUnfree = true;
     nix.settings.auto-optimise-store = true;
