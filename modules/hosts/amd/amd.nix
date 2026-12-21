@@ -23,6 +23,7 @@
       config.flake.modules.nixos."android-connect"
       config.flake.modules.nixos."fonts"
       config.flake.modules.nixos."gaming"
+      config.flake.modules.nixos."retro-gaming"
       config.flake.modules.nixos."packages"
       config.flake.modules.nixos."virt-manager"
       config.flake.modules.nixos."howdy"
