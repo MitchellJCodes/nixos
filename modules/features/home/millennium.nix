@@ -6,6 +6,16 @@
     programs.steam.theme = pkgs.millenniumThemes.material-theme;
 
     programs.steam.millenniumConfig = {
+      general = {
+        checkForMillenniumUpdates = false;
+        checkForPluginAndThemeUpdates = false;
+        shouldShowThemePluginUpdateNotifications = false;
+        onMillenniumUpdate = 0;
+      };
+
+      notifications = {
+        showUpdateNotifications = false;
+      };
       themes.conditions."material-theme-steam" = {
         "color" = "Matugen";
         "Font" = "Adwaita Sans";
