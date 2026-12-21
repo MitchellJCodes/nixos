@@ -1,12 +1,12 @@
 {inputs, ...}: {
   flake.modules.homeManager.millennium = {pkgs, ...}: {
     imports = [
-      inputs.nixos-millennium.homeManager.default
+      inputs.nixos-millennium.homeManagerModules.default
     ];
-    programs.steam.theme = pkgs.millenniumThemes.space;
+    programs.steam.theme = pkgs.millenniumThemes.material;
 
     programs.steam.millenniumConfig = {
-      themes.conditions."space-theme-steam" = {
+      themes.conditions."material-theme-steam" = {
         "Achievement Notification" = "no";
         "Add shelf button" = "no";
         "Always show download bar" = "no";
@@ -54,11 +54,8 @@
       };
     };
 
-    programs.steam.plugins = with pkgs.millenniumPlugins; [browser-history];
-
     programs.steam.extensions = [
       {id = "cjpalhdlnbpafiamejdnhcphjbkeiagm";} # ublock origin
-      {id = "kdbmhfkmnlmbkgbabkdealhhbfhlmmon";} # steamdb
     ];
   };
 }
