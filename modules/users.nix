@@ -77,9 +77,9 @@ in {
             username = name;
             homeDirectory = "/home/${name}";
             stateVersion = user.home.stateVersion;
+            backupFileExtension = "backup";
           };
           xdg.enable = true;
-          backup.FileExtension = "backup";
         })
         users;
     };
