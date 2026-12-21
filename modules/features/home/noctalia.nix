@@ -34,10 +34,29 @@
           ];
         };
 
+        battery = {
+          color = "primary";
+          display_mode = "graphic";
+          enabled = true;
+          hide_when_full = true;
+          icon_color = "primary";
+          show_label = false;
+        };
+
+        control-center = {
+          enabled = true;
+          glyph = "power";
+        };
+
         brightness = {
           enable_ddcutil = true;
           minimum_brightness = 0.01;
           sync_all_monitors = true;
+          show_label = false;
+        };
+
+        volume = {
+          show_label = false;
         };
 
         config = {};
@@ -114,21 +133,6 @@
           enabled = true;
           schema_version = 2;
 
-          widget_order = [
-            "lockscreen-login-box@DP-1"
-            "lockscreen-login-box@DP-3"
-            "lockscreen-login-box@winit"
-            "lockscreen-login-box@WL-1"
-            "lockscreen-login-box@HDMI-A-1"
-            "lockscreen-login-box@eDP-1"
-            "lockscreen-login-box@eDP-2"
-            "lockscreen-widget-0000000000000001"
-            "lockscreen-widget-0000000000000002"
-            "lockscreen-widget-0000000000000003"
-            "lockscreen-widget-0000000000000004"
-            "lockscreen-login-box@DP-2"
-          ];
-
           grid = {
             cell_size = 16;
             major_interval = 4;
@@ -150,9 +154,7 @@
 
           "demencia89/androidconnect".hide_when_disconnected = true;
 
-          "muhammadessam/umbriel-monitor-control" = {
-            panel_layer = "overlay";
-          };
+          "muhammadessam/umbriel-monitor-control".panel_layer = "overlay";
 
           "noctalia/screen_recorder" = {
             audio_source = "both";
@@ -464,20 +466,6 @@
 
           android-connect = {
             type = "demencia89/androidconnect:bar";
-          };
-
-          battery = {
-            color = "primary";
-            display_mode = "graphic";
-            enabled = true;
-            hide_when_full = true;
-            icon_color = "primary";
-            show_label = false;
-          };
-
-          control-center = {
-            enabled = true;
-            glyph = "power";
           };
 
           mpvpaper.type = "noctalia/mpvpaper:mpvpaper";
