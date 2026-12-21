@@ -3,7 +3,7 @@
     imports = [
       inputs.nixos-millennium.homeManagerModules.default
     ];
-    programs.steam.theme = pkgs.millenniumThemes.material;
+    programs.steam.theme = pkgs.millenniumThemes.material-theme;
 
     programs.steam.millenniumConfig = {
       themes.conditions."material-theme-steam" = {
