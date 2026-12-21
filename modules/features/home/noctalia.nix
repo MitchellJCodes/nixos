@@ -34,29 +34,10 @@
           ];
         };
 
-        battery = {
-          color = "primary";
-          display_mode = "graphic";
-          enabled = true;
-          hide_when_full = true;
-          icon_color = "primary";
-          show_label = false;
-        };
-
-        control-center = {
-          enabled = true;
-          glyph = "power";
-        };
-
         brightness = {
           enable_ddcutil = true;
           minimum_brightness = 0.01;
           sync_all_monitors = true;
-          show_label = false;
-        };
-
-        volume = {
-          show_label = false;
         };
 
         config = {};
@@ -131,13 +112,6 @@
 
         lockscreen_widgets = {
           enabled = true;
-          schema_version = 2;
-
-          grid = {
-            cell_size = 16;
-            major_interval = 4;
-            visible = true;
-          };
         };
 
         nightlight.enabled = true;
@@ -154,7 +128,9 @@
 
           "demencia89/androidconnect".hide_when_disconnected = true;
 
-          "muhammadessam/umbriel-monitor-control".panel_layer = "overlay";
+          "muhammadessam/umbriel-monitor-control" = {
+            panel_layer = "overlay";
+          };
 
           "noctalia/screen_recorder" = {
             audio_source = "both";
@@ -466,6 +442,28 @@
 
           android-connect = {
             type = "demencia89/androidconnect:bar";
+          };
+
+          battery = {
+            color = "primary";
+            display_mode = "graphic";
+            enabled = true;
+            hide_when_full = true;
+            icon_color = "primary";
+            show_label = false;
+          };
+
+          volume = {
+            show_label = false;
+          };
+
+          brightness = {
+            show_label = false;
+          };
+
+          control-center = {
+            enabled = true;
+            glyph = "power";
           };
 
           mpvpaper.type = "noctalia/mpvpaper:mpvpaper";
