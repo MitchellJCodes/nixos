@@ -31,11 +31,11 @@
         "Hide URL Bar" = "yes";
         "Bottom Bar Style" = "Default";
 
-        "Hide Left Sidebar" = "yes";
+        "Hide Left Sidebar" = "no";
         "What's New" = "Compact";
         "Hide Add Shelf" = "yes";
         "Hide Activity Posting" = "yes";
-        "Remove Shiny Effect" = "yes";
+        "Remove Shiny Effect" = "no";
         "Game Card Hover Animation" = "Default";
         "Big Game Card Hover Animation" = "Default";
 
