@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.swap = {...}: {
+  flake.modules.nixos.desktop-swap = {...}: {
     zramSwap = {
       enable = true;
       memoryPercent = 50;
@@ -9,7 +9,7 @@
     swapDevices = [
       {
         device = "/var/lib/swapfile";
-        size = 32 * 1024;
+        size = 8 * 1024;
       }
     ];
   };

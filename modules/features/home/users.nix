@@ -25,9 +25,9 @@
   ];
 
   users = {
-    mitch = {
-      description = "Mitch";
-      hashedPassword = "$y$j9T$gA1VLMyVjLTBg/mObqTTL/$3UtVQ/pFc637EPNRehTRxrHGPLIGPbmV.zKrM0O0VvA";
+    default-user = {
+      description = "Default User";
+      hashedPassword = "$y$j9T$76Fnps9bEeqDL.6iu70ek0$XO4YDqrTZ4t4tOxYnqLrGB5N3Pgl97XgxAQ8Ctbow8A";
       shell = "nushell";
 
       extraGroups = [
@@ -52,7 +52,7 @@ in {
     # Primary user
     options.my.primaryUser = lib.mkOption {
       type = lib.types.str;
-      default = "mitch";
+      default = "default-user";
       description = "The primary interactive system user.";
     };
 

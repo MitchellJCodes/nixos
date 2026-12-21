@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosConfigurations.nvidia-laptop-nixos-btw = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.nvidia-nixos-btw = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
     specialArgs = {inherit inputs;};
@@ -12,7 +12,7 @@
       inputs.home-manager.nixosModules.default
 
       config.flake.modules.nixos."boot"
-      config.flake.modules.nixos."networking-nvidia-laptop"
+      config.flake.modules.nixos."networking-nvidia"
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."users"
@@ -28,12 +28,12 @@
       config.flake.modules.nixos."virt-manager"
       config.flake.modules.nixos."howdy"
       config.flake.modules.nixos."services"
-      config.flake.modules.nixos."laptop-swap"
-      config.flake.modules.nixos."laptop-nvidia"
+      config.flake.modules.nixos."swap"
+      config.flake.modules.nixos."nvidia"
 
       ./_hardware-configuration.nix
       {
-        system.stateVersion = "26.05";
+        system.stateVersion = "26.11";
         nixpkgs.hostPlatform = "x86_64-linux";
       }
     ];
