@@ -22,6 +22,7 @@
     fastfetch
     desktop-defaults
     nix-search-tv
+    millennium
   ];
 
   users = {
