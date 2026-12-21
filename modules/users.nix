@@ -79,6 +79,7 @@ in {
             stateVersion = user.home.stateVersion;
           };
           xdg.enable = true;
+          backup.FileExtension = "backup";
         })
         users;
     };
