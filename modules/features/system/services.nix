@@ -1,6 +1,5 @@
 {...}: {
   flake.modules.nixos.services = {pkgs, ...}: {
-    # Disable hibernation, but keep regular suspend/sleep
     systemd.sleep.settings.Sleep = {
       AllowSuspend = true;
       AllowHibernation = true;
@@ -8,13 +7,11 @@
       AllowSuspendThenHibernate = true;
     };
 
-    # Hardware / power
     hardware.bluetooth.enable = true;
     hardware.i2c.enable = true;
     services.upower.enable = true;
     services.power-profiles-daemon.enable = true;
 
-    # Automatically switch power profiles based on AC/battery state
     services.udev.extraRules = ''
       # AC connected: balanced
       ACTION=="change", SUBSYSTEM=="power_supply", ATTR{type}=="Mains", ENV{POWER_SUPPLY_ONLINE}=="1", RUN+="${pkgs.power-profiles-daemon}/bin/powerprofilesctl set balanced"
@@ -23,17 +20,14 @@
       ACTION=="change", SUBSYSTEM=="power_supply", ATTR{type}=="Mains", ENV{POWER_SUPPLY_ONLINE}=="0", RUN+="${pkgs.power-profiles-daemon}/bin/powerprofilesctl set power-saver"
     '';
 
-    # Printing
     services.printing = {
       enable = true;
       webInterface = true;
     };
 
-    # File system handling
     services.gvfs.enable = true;
     services.udisks2.enable = true;
 
-    # Security
     services.gnome.gnome-keyring.enable = true;
     security = {
       polkit.enable = true;
@@ -43,18 +37,16 @@
       };
     };
 
-    # AppImage
     programs.appimage = {
       enable = true;
       binfmt = true;
     };
 
-    # Nix helper & settings
     programs.nh = {
       enable = true;
       clean.enable = true;
       clean.extraArgs = "--keep-since 4d --keep 3";
-      flake = "/home/mitch/Projects/nixos/";
+      flake = "github:mitchelljcodes/nixos";
     };
     nixpkgs.config.allowUnfree = true;
     nix.settings.auto-optimise-store = true;
@@ -63,13 +55,11 @@
       "flakes"
     ];
 
-    # X11 keyboard configuration
     services.xserver.xkb = {
       layout = "us";
       variant = "";
     };
 
-    # Timezone and Locale
     time.timeZone = "America/New_York";
 
     i18n = {
