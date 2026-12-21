@@ -21,8 +21,9 @@
         "Font" = "Adwaita Sans";
         "Online Indicator" = "Alternative";
 
+        "Toolbar Icon" = "Steam";
         "Toolbar Title" = "Default";
-        "Toolbar Icon" = "Material Design";
+        "Toolbar Title Based on Icon" = "no";
         "Hide News Button" = "yes";
         "Hide Notifications Button" = "yes";
         "Hide Big Picture Mode Button" = "yes";
