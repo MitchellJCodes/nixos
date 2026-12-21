@@ -1,7 +1,7 @@
 {...}: {
-  flake.modules.nixos.networking = {...}: {
+  flake.modules.nixos.networking-nvidia-laptop = {...}: {
     networking = {
-      hostName = "nixos-btw";
+      hostName = "nvidia-laptop-nixos-btw";
 
       networkmanager = {
         enable = true;

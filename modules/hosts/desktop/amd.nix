@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosConfigurations.amd = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.amd-nixos-btw = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
     specialArgs = {inherit inputs;};
@@ -12,7 +12,7 @@
       inputs.home-manager.nixosModules.default
 
       config.flake.modules.nixos."boot"
-      config.flake.modules.nixos."networking"
+      config.flake.modules.nixos."networking-amd"
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."users"

@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosConfigurations.nvidia-laptop = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.nvidia-laptop-nixos-btw = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
     specialArgs = {inherit inputs;};
@@ -12,7 +12,7 @@
       inputs.home-manager.nixosModules.default
 
       config.flake.modules.nixos."boot"
-      config.flake.modules.nixos."networking"
+      config.flake.modules.nixos."networking-nvidia-laptop"
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."greeter"
       config.flake.modules.nixos."users"
