@@ -39,10 +39,6 @@
       enableBashIntegration = true;
     };
 
-    initExtra = ''
-      [[ $- == *i* ]] && source ${pkgs.blesh}/share/blesh/ble.sh
-    '';
-
     home.packages = with pkgs; [
       eza
     ];
