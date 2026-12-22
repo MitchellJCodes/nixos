@@ -20,6 +20,7 @@
       config.flake.modules.nixos."nushell"
       config.flake.modules.nixos."cardwired"
       config.flake.modules.nixos."umbriel"
+      config.flake.modules.nixos."noctalia"
       config.flake.modules.nixos."android-connect"
       config.flake.modules.nixos."fonts"
       config.flake.modules.nixos."gaming"
