@@ -16,8 +16,6 @@
       };
     };
 
-    programs.blesh.enable = true;
-
     programs.starship = {
       enable = true;
       enableBashIntegration = true;
