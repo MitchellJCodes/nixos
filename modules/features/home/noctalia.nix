@@ -2,7 +2,7 @@
   flake.modules.homeManager.noctalia = {pkgs, ...}: {
     programs.noctalia = {
       enable = true;
-      systemd.enable = true;
+      # systemd.enable = true;
 
       settings = {
         audio = {
