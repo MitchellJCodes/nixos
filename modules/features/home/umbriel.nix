@@ -96,7 +96,6 @@
 
         general = {
           autostart = [
-            "noctalia"
             "foot --server"
             "systemctl --user start app-com.mitchellh.ghostty.service"
             "pywalfox install"
