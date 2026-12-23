@@ -502,6 +502,12 @@
       psmisc
       qrencode
       sshfs
+
+      (pkgs.python314.withPackages (ps: [
+        ps.numpy
+        ps.onnxruntime
+        ps.pillow
+      ]))
     ];
   };
 

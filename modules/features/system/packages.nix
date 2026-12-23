@@ -18,13 +18,6 @@
       tldr
       sl
 
-      (python3.withPackages (ps:
-        with ps; [
-          numpy
-          onnxruntime
-          pillow
-        ]))
-
       mpv
       jellyfin-desktop
       snapshot
