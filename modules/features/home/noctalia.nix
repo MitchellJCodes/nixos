@@ -502,7 +502,14 @@
       psmisc
       qrencode
       sshfs
-      python3
+
+      # Noctalia wallpaper depth
+      (python3.withPackages (ps:
+        with ps; [
+          numpy
+          onnxruntime
+          pillow
+        ]))
     ];
   };
 
