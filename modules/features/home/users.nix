@@ -4,6 +4,7 @@
   sharedHomeModules = with homeManager; [
     nushell
     bash
+    xdg
     umbriel
     noctalia
     luciole
@@ -79,13 +80,6 @@ in {
             homeDirectory = "/home/${name}";
             stateVersion = user.home.stateVersion;
             backupFileExtension = "backup";
-          };
-          xdg = {
-            enable = true;
-            userDirs = {
-              enable = true;
-              createDirectories = true;
-            };
           };
         })
         users;
