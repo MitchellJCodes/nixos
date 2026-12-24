@@ -80,9 +80,12 @@ in {
             stateVersion = user.home.stateVersion;
             backupFileExtension = "backup";
           };
-          xdg.userDirs = {
+          xdg = {
             enable = true;
-            createDirectories = true;
+            userDirs = {
+              enable = true;
+              createDirectories = true;
+            };
           };
         })
         users;
