@@ -16,6 +16,7 @@
       config.flake.modules.nixos."audio"
       config.flake.modules.nixos."graphics"
       config.flake.modules.nixos."greeter"
+      config.flake.modules.nixos."umbriel"
       config.flake.modules.nixos."users"
       config.flake.modules.nixos."bash"
       config.flake.modules.nixos."nushell"
