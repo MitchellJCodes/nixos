@@ -31,6 +31,7 @@
       config.flake.modules.nixos."services"
       config.flake.modules.nixos."desktop-swap"
       config.flake.modules.nixos."gpu-screen-recorder"
+      config.flake.modules.nixos."kdeconnect"
 
       ./_hardware-configuration.nix
       {

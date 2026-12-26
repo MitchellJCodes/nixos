@@ -32,6 +32,7 @@
       config.flake.modules.nixos."laptop-swap"
       config.flake.modules.nixos."laptop-nvidia"
       config.flake.modules.nixos."gpu-screen-recorder"
+      config.flake.modules.nixos."kdeconnect"
 
       ./_hardware-configuration.nix
       {

@@ -25,7 +25,6 @@
     nix-search-tv
     millennium
     obs-studio
-    kdeconnect
     lazygit
   ];
 
