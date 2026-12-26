@@ -41,11 +41,5 @@
       hyphen
       hyphenDicts.en_US
     ];
-    programs.lazygit.enable = true;
-    programs.kdeconnect.enable = true;
-    programs.gpu-screen-recorder = {
-      enable = true;
-      ui.enable = true;
-    };
   };
 }
