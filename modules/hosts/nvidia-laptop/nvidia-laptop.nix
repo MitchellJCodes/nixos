@@ -31,6 +31,7 @@
       config.flake.modules.nixos."services"
       config.flake.modules.nixos."laptop-swap"
       config.flake.modules.nixos."laptop-nvidia"
+      config.flake.modules.nixos."gpu-screen-recorder"
 
       ./_hardware-configuration.nix
       {
