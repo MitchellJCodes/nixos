@@ -43,16 +43,6 @@
     ];
     programs.lazygit.enable = true;
     programs.kdeconnect.enable = true;
-    programs.obs-studio = {
-      enable = true;
-
-      plugins = with pkgs.obs-studio-plugins; [
-        obs-backgroundremoval
-        obs-pipewire-audio-capture
-        obs-gstreamer
-        obs-vkcapture
-      ];
-    };
     programs.gpu-screen-recorder = {
       enable = true;
       ui.enable = true;

@@ -24,6 +24,7 @@
     desktop-defaults
     nix-search-tv
     millennium
+    obs-studio
   ];
 
   users = {
