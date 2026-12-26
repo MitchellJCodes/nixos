@@ -1,10 +1,10 @@
 {...}: {
-  flake.modules.nixos.packages = {
+  flake.modules.homeManager.general-packages = {
     config,
     pkgs,
     ...
   }: {
-    environment.systemPackages = with pkgs; [
+    home.packages = with pkgs; [
       wl-clipboard
       file
       ffmpeg

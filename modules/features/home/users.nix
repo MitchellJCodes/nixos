@@ -2,6 +2,7 @@
   inherit (config.flake.modules) homeManager;
 
   sharedHomeModules = with homeManager; [
+    general-packages
     nushell
     bash
     xdg
