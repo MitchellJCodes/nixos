@@ -9,8 +9,6 @@
       file
       ffmpeg
       _7zz
-      fd
-      tldr
       sl
 
       jellyfin-desktop
