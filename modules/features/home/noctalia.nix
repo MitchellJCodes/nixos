@@ -489,7 +489,7 @@
       };
     };
 
-    programs.packages.mpvpaper.enable = true;
+    programs.mpvpaper.enable = true;
 
     home.packages = with pkgs; [
       # Brightness control
