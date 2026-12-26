@@ -7,7 +7,6 @@
     environment.systemPackages = with pkgs; [
       wl-clipboard
       file
-      git
       ffmpeg
       _7zz
       fd

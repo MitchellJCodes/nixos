@@ -25,7 +25,7 @@
     nix-search-tv
     millennium
     obs-studio
-    lazygit
+    git
     libreoffice
     mpv
     ripgrep
