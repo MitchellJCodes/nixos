@@ -489,10 +489,9 @@
       };
     };
 
-    home.packages = with pkgs; [
-      # Theme
-      mpvpaper
+    programs.packages.mpvpaper.enable = true;
 
+    home.packages = with pkgs; [
       # Brightness control
       ddcutil
 
