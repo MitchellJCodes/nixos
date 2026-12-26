@@ -27,6 +27,7 @@
     obs-studio
     lazygit
     libreoffice
+    mpv
   ];
 
   users = {
