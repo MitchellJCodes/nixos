@@ -18,7 +18,6 @@
       tldr
       sl
 
-      mpv
       jellyfin-desktop
       snapshot
       quodlibet

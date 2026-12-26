@@ -28,6 +28,7 @@
     lazygit
     libreoffice
     mpv
+    ripgrep
   ];
 
   users = {
