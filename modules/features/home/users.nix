@@ -26,6 +26,7 @@
     millennium
     obs-studio
     lazygit
+    libreoffice
   ];
 
   users = {

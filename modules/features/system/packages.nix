@@ -34,12 +34,6 @@
       gearlever
       seahorse
       btrfs-assistant
-
-      libreoffice
-      hunspell
-      hunspellDicts.en_US
-      hyphen
-      hyphenDicts.en_US
     ];
   };
 }
