@@ -31,6 +31,8 @@
     ripgrep
     fzf
     bat
+    tldr
+    fd
   ];
 
   users = {
