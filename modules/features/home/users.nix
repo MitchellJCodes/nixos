@@ -30,6 +30,7 @@
     mpv
     ripgrep
     fzf
+    bat
   ];
 
   users = {

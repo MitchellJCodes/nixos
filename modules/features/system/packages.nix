@@ -7,13 +7,10 @@
     environment.systemPackages = with pkgs; [
       wl-clipboard
       file
-      fastfetch
       git
       ffmpeg
       _7zz
       fd
-      fzf
-      bat
       tldr
       sl
 
