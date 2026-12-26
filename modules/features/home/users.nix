@@ -29,6 +29,7 @@
     libreoffice
     mpv
     ripgrep
+    fzf
   ];
 
   users = {

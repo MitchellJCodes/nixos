@@ -9,7 +9,6 @@
       file
       fastfetch
       git
-      ripgrep
       ffmpeg
       _7zz
       fd
