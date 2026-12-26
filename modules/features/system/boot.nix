@@ -1,7 +1,6 @@
 {...}: {
   flake.modules.nixos.boot = {pkgs, ...}: {
     boot = {
-      # Filesystems
       supportedFilesystems = {
         btrfs = true;
         ext4 = true;
