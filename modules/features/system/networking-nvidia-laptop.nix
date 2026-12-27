@@ -22,7 +22,7 @@
     };
 
     # Disable NetworkManager wait-online at boot
-    systemd.services.NetworkManager-wait-online.enable = false;
+    systemd.services.NetworkManager-wait-online.enable = true;
 
     # Network service discovery / mDNS
     services.avahi = {
