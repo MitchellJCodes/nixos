@@ -6,6 +6,10 @@
 
       settings = {
         show_banner = false;
+        show_hints = true;
+        status_line = {
+          signature = true;
+        };
       };
 
       shellAliases = {
