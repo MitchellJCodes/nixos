@@ -6,7 +6,10 @@
       networkmanager = {
         enable = true;
         dns = "systemd-resolved";
+        wifi.backend = "iwd";
       };
+
+      wireless.iwd.enable = true;
 
       firewall = {
         enable = true;
