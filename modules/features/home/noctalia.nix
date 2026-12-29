@@ -20,6 +20,7 @@
             "volume"
             "brightness"
             "battery"
+            "network"
             "control-center"
           ];
           margin_edge = 0;
@@ -458,6 +459,10 @@
           };
 
           brightness = {
+            show_label = false;
+          };
+
+          network = {
             show_label = false;
           };
 
