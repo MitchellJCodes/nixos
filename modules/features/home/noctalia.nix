@@ -63,7 +63,7 @@
           pinned = [
             "librewolf"
             "thunderbird"
-            "com.mitchellh.ghostty"
+            "footclient"
             "startcenter"
             "dev.noctalia.luciole"
             "steam"

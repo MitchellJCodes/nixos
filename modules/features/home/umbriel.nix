@@ -200,7 +200,7 @@
 
           # Applications and session
           "Mod+Return" = {
-            action = "spawn ghostty";
+            action = "spawn footclient";
             repeat = false;
           };
           "Mod+E" = {

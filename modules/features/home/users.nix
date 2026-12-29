@@ -13,7 +13,7 @@
     cursor
     gtk
     qt
-    ghostty
+    foot
     direnv
     btop
     helix
