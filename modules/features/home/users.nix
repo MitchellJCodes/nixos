@@ -23,7 +23,7 @@
     thunderbird
     fastfetch
     desktop-defaults
-    # nix-search-tv
+    nix-search-tv
     millennium
     obs-studio
     git
