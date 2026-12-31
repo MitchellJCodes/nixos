@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.qt = {pkgs, ...}: {
+  den.aspects.qt.homeManager = {pkgs, ...}: {
     qt = {
       enable = true;
 

@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.foot = {...}: {
+  den.aspects.foot.homeManager = {...}: {
     programs.foot = {
       enable = true;
 
@@ -7,6 +7,7 @@
         main = {
           font = "AdwaitaMono Nerd Font Mono:size=13";
           pad = "10x10";
+          include = "~/.config/foot/themes/noctalia";
         };
 
         colors-dark = {

@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.yazi = {pkgs, ...}: {
+  den.aspects.yazi.homeManager = {pkgs, ...}: {
     programs.yazi = {
       enable = true;
 

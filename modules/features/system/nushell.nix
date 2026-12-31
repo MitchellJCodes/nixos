@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.nushell = {pkgs, ...}: {
-    programs.nushell.enable = true;
+  den.aspects.nushell.nixos = {pkgs, ...}: {
+    environment.shells = with pkgs; [nushell];
   };
 }

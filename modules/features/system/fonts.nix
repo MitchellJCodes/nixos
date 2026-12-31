@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.fonts = {pkgs, ...}: {
+  den.aspects.fonts.nixos = {pkgs, ...}: {
     fonts = {
       fontconfig = {
         enable = true;

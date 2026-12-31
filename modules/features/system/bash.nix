@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.bash = {pkgs, ...}: {
-    programs.bash.enable = true;
+  den.aspects.bash.nixos = {pkgs, ...}: {
+    environment.shells = with pkgs; [bashInteractive];
   };
 }

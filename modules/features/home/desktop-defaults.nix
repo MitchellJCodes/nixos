@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.desktop-defaults = {...}: {
+  den.aspects.desktop-defaults.homeManager = {...}: {
     xdg.mimeApps = {
       enable = true;
       defaultApplications = {

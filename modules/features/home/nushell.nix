@@ -1,11 +1,15 @@
 {...}: {
-  flake.modules.homeManager.nushell = {pkgs, ...}: {
+  den.aspects.nushell.homeManager = {pkgs, ...}: {
     programs.nushell = {
       enable = true;
       loadSessionVariables = true;
 
       settings = {
         show_banner = false;
+        show_hints = true;
+        status_line = {
+          signature = true;
+        };
       };
 
       shellAliases = {

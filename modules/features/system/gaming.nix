@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.gaming = {pkgs, ...}: {
+  den.aspects.gaming.nixos = {pkgs, ...}: {
     programs.gamemode.enable = true;
 
     programs.gamescope = {

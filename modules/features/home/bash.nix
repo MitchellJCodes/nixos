@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.bash = {pkgs, ...}: {
+  den.aspects.bash.homeManager = {pkgs, ...}: {
     programs.bash = {
       enable = true;
 

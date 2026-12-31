@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.optional-firefox = {...}: let
+  den.aspects.optional-firefox.nixos = {...}: let
     extension = id: {
       name = id;
       value = {

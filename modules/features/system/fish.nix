@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.fish = {pkgs, ...}: {
-    programs.fish.enable = true;
+  den.aspects.fish.nixos = {pkgs, ...}: {
+    environment.shells = with pkgs; [fish];
   };
 }

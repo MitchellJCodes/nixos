@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.nix-search-tv = {pkgs, ...}: {
+  den.aspects.nix-search-tv.homeManager = {pkgs, ...}: {
     programs.nix-search-tv = {
       enable = true;
       enableTelevisionIntegration = true;

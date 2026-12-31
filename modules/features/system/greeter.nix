@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.greeter = {
+  den.aspects.greeter.nixos = {
     config,
     pkgs,
     ...

@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.wallpapers = {...}: {
+  den.aspects.wallpapers.homeManager = {...}: {
     home.activation.copyWallpapers = ''
       mkdir -p "$HOME/Pictures/Wallpapers"
 

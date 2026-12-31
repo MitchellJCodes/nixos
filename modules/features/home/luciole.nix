@@ -1,5 +1,5 @@
 {inputs, ...}: {
-  flake.modules.homeManager.luciole = {...}: {
+  den.aspects.luciole.homeManager = {...}: {
     imports = [
       inputs.luciole.homeModules.default
     ];

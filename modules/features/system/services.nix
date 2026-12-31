@@ -1,10 +1,10 @@
 {...}: {
-  flake.modules.nixos.services = {pkgs, ...}: {
+  den.aspects.services.nixos = {pkgs, ...}: {
     systemd.sleep.settings.Sleep = {
       AllowSuspend = true;
-      AllowHibernation = false;
-      AllowHybridSleep = false;
-      AllowSuspendThenHibernate = false;
+      AllowHibernation = true;
+      AllowHybridSleep = true;
+      AllowSuspendThenHibernate = true;
     };
 
     hardware.bluetooth.enable = true;

@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.retro-gaming = {pkgs, ...}: {
+  den.aspects.retro-gaming.nixos = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [
       (retroarch.withCores (
         cores:

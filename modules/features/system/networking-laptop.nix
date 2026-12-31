@@ -1,7 +1,7 @@
 {...}: {
-  flake.modules.nixos.networking-nvidia-laptop = {...}: {
+  den.aspects.networking-nvidia-laptop.nixos = {...}: {
     networking = {
-      hostName = "nvidia-laptop-nixos-btw";
+      hostName = "laptop-nixos-btw";
 
       networkmanager = {
         enable = true;
@@ -22,7 +22,7 @@
     };
 
     # Disable NetworkManager wait-online at boot
-    systemd.services.NetworkManager-wait-online.enable = false;
+    systemd.services.NetworkManager-wait-online.enable = true;
 
     # Network service discovery / mDNS
     services.avahi = {
@@ -45,10 +45,10 @@
 
       settings.Resolve = {
         DNS = [
-          "1.1.1.1"
-          "1.0.0.1"
-          "2606:4700:4700::1111#one.one.one.one"
-          "2606:4700:4700::1001#one.one.one.one"
+          "9.9.9.9"
+          "149.112.112.112#dns.quad9.net"
+          "2620:fe::fe#dns.quad9.net"
+          "2620:fe::9#dns.quad9.net"
         ];
 
         DNSOverTLS = "true";

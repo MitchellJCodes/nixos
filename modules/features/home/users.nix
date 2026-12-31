@@ -1,35 +1,47 @@
-{config, ...}: let
-  inherit (config.flake.modules) homeManager;
+{den, ...}: {
+  den.aspects.mitch = {
+    includes = [
+      den.batteries.define-user
 
-  sharedHomeModules = with homeManager; [
-    nushell
-    bash
-    umbriel
-    noctalia
-    luciole
-    wallpapers
-    cursor
-    gtk
-    qt
-    ghostty
-    direnv
-    btop
-    helix
-    yazi
-    zellij
-    librewolf
-    thunderbird
-    fastfetch
-    desktop-defaults
-    nix-search-tv
-  ];
+      den.aspects.general-packages
+      den.aspects.nushell
+      den.aspects.bash
+      den.aspects.xdg
+      den.aspects.umbriel
+      den.aspects.noctalia
+      den.aspects.luciole
+      den.aspects.wallpapers
+      den.aspects.cursor
+      den.aspects.gtk
+      den.aspects.qt
+      den.aspects.foot
+      den.aspects.direnv
+      den.aspects.btop
+      den.aspects.helix
+      den.aspects.yazi
+      den.aspects.zellij
+      den.aspects.librewolf
+      den.aspects.thunderbird
+      den.aspects.fastfetch
+      den.aspects.desktop-defaults
+      den.aspects.nix-search-tv
+      den.aspects.millennium
+      den.aspects.obs-studio
+      den.aspects.git
+      den.aspects.libreoffice
+      den.aspects.mpv
+      den.aspects.ripgrep
+      den.aspects.fzf
+      den.aspects.bat
+      den.aspects.tldr
+      den.aspects.fd
+    ];
 
-  users = {
-    default-user = {
-      description = "Default User";
-      hashedPassword = "$y$j9T$76Fnps9bEeqDL.6iu70ek0$XO4YDqrTZ4t4tOxYnqLrGB5N3Pgl97XgxAQ8Ctbow8A";
-      shell = "nushell";
-
+    user = {pkgs, ...}: {
+      isNormalUser = true;
+      description = "Mitch";
+      hashedPassword = "$y$j9T$gA1VLMyVjLTBg/mObqTTL/$3UtVQ/pFc637EPNRehTRxrHGPLIGPbmV.zKrM0O0VvA";
+      shell = pkgs.nushell;
       extraGroups = [
         "networkmanager"
         "wheel"
@@ -38,50 +50,11 @@
         "adbusers"
         "video"
       ];
+    };
 
+    homeManager = {
       home.stateVersion = "26.05";
-      home.modules = sharedHomeModules;
-    };
-  };
-in {
-  flake.modules.nixos.users = {
-    lib,
-    pkgs,
-    ...
-  }: {
-    # Primary user
-    options.my.primaryUser = lib.mkOption {
-      type = lib.types.str;
-      default = "default-user";
-      description = "The primary interactive system user.";
-    };
-
-    config = {
-      # NixOS user accounts
-      users.users =
-        lib.mapAttrs (name: user: {
-          isNormalUser = true;
-          description = user.description;
-          hashedPassword = user.hashedPassword;
-          shell = pkgs.${user.shell};
-          extraGroups = user.extraGroups;
-        })
-        users;
-
-      # Home Manager user configurations
-      home-manager.users =
-        lib.mapAttrs (name: user: {
-          imports = user.home.modules;
-
-          home = {
-            username = name;
-            homeDirectory = "/home/${name}";
-            stateVersion = user.home.stateVersion;
-            backupFileExtension = "backup";
-          };
-          xdg.enable = true;
-        })
-        users;
+      home.backupFileExtension = "backup";
     };
   };
 }

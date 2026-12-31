@@ -1,0 +1,31 @@
+{...}: {
+  den.aspects.general-packages.homeManager = {
+    config,
+    pkgs,
+    ...
+  }: {
+    home.packages = with pkgs; [
+      wl-clipboard
+      file
+      ffmpeg
+      _7zz
+      sl
+
+      jellyfin-desktop
+      snapshot
+      quodlibet
+      qalculate-gtk
+      imv
+      gnome-disk-utility
+      audacity
+      signal-desktop
+      xarchiver
+      localsend
+      system-config-printer
+      komikku
+      gearlever
+      seahorse
+      btrfs-assistant
+    ];
+  };
+}

@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.optional-rog = {pkgs, ...}: {
+  den.aspects.optional-rog.nixos = {pkgs, ...}: {
     services.asusd.enable = true;
     programs.rog-control-center.enable = true;
 

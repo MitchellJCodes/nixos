@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.virt-manager = {
+  den.aspects.virt-manager.nixos = {
     config,
     pkgs,
     ...

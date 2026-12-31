@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.librewolf = {pkgs, ...}: let
+  den.aspects.librewolf.homeManager = {pkgs, ...}: let
     extension = id: {
       name = id;
       value = {
@@ -160,15 +160,17 @@
       "cookiebanners.service.mode" = 2;
       "privacy.sanitize.sanitizeOnShutdown" = false;
       "webgl.disabled" = false;
+      "webgl.enable-webgl2" = true;
       "privacy.resistFingerprinting" = false;
       "sidebar.verticalTabs" = true;
       "sidebar.expandOnHover" = true;
       "browser.tabs.inTitlebar" = 0;
       "browser.download.autohideButton" = true;
+      "browser.toolbars.bookmarks.visibility" = "never";
     };
 
     home.packages = with pkgs; [
-      pywalfox-native
+      # pywalfox-native
     ];
   };
 }

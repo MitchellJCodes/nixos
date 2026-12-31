@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.cardwired = {...}: {
+  den.aspects.cardwired.nixos = {...}: {
     services.cardwired = {
       enable = true;
       settings = {

@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.gtk = {pkgs, ...}: {
+  den.aspects.gtk.homeManager = {pkgs, ...}: {
     gtk = {
       enable = true;
 

@@ -1,5 +1,5 @@
 {inputs, ...}: {
-  flake.modules.homeManager.umbriel = {pkgs, ...}: {
+  den.aspects.umbriel.homeManager = {pkgs, ...}: {
     imports = [
       inputs.umbriel.homeModules.default
     ];
@@ -96,7 +96,6 @@
 
         general = {
           autostart = [
-            "noctalia"
             "foot --server"
             "systemctl --user start app-com.mitchellh.ghostty.service"
             "pywalfox install"
@@ -201,7 +200,7 @@
 
           # Applications and session
           "Mod+Return" = {
-            action = "spawn ghostty";
+            action = "spawn footclient";
             repeat = false;
           };
           "Mod+E" = {

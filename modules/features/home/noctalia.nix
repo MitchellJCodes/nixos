@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.noctalia = {pkgs, ...}: {
+  den.aspects.noctalia.homeManager = {pkgs, ...}: {
     programs.noctalia = {
       enable = true;
       systemd.enable = true;
@@ -20,6 +20,7 @@
             "volume"
             "brightness"
             "battery"
+            "network"
             "control-center"
           ];
           margin_edge = 0;
@@ -63,7 +64,7 @@
           pinned = [
             "librewolf"
             "thunderbird"
-            "com.mitchellh.ghostty"
+            "footclient"
             "startcenter"
             "dev.noctalia.luciole"
             "steam"
@@ -112,28 +113,6 @@
 
         lockscreen_widgets = {
           enabled = true;
-          schema_version = 2;
-
-          widget_order = [
-            "lockscreen-login-box@DP-1"
-            "lockscreen-login-box@DP-3"
-            "lockscreen-login-box@winit"
-            "lockscreen-login-box@WL-1"
-            "lockscreen-login-box@HDMI-A-1"
-            "lockscreen-login-box@eDP-1"
-            "lockscreen-login-box@eDP-2"
-            "lockscreen-widget-0000000000000001"
-            "lockscreen-widget-0000000000000002"
-            "lockscreen-widget-0000000000000003"
-            "lockscreen-widget-0000000000000004"
-            "lockscreen-login-box@DP-2"
-          ];
-
-          grid = {
-            cell_size = 16;
-            major_interval = 4;
-            visible = true;
-          };
         };
 
         nightlight.enabled = true;
@@ -475,6 +454,18 @@
             show_label = false;
           };
 
+          volume = {
+            show_label = false;
+          };
+
+          brightness = {
+            show_label = false;
+          };
+
+          network = {
+            show_label = false;
+          };
+
           control-center = {
             enabled = true;
             glyph = "power";
@@ -503,10 +494,9 @@
       };
     };
 
-    home.packages = with pkgs; [
-      # Theme
-      mpvpaper
+    programs.mpvpaper.enable = true;
 
+    home.packages = with pkgs; [
       # Brightness control
       ddcutil
 
@@ -516,22 +506,13 @@
       psmisc
       qrencode
       sshfs
-      python3
+
+      (pkgs.python314.withPackages (ps: [
+        ps.numpy
+        ps.onnxruntime
+        ps.pillow
+      ]))
     ];
   };
 
-  flake.modules.nixos.android-connect = {
-    config,
-    pkgs,
-    ...
-  }: {
-    # V4L2 loopback for AndroidConnect / scrcpy
-    boot.extraModulePackages = with config.boot.kernelPackages; [
-      v4l2loopback
-    ];
-
-    boot.extraModprobeConfig = ''
-      options v4l2loopback devices=1 video_nr=10 card_label="scrcpy-panel" exclusive_caps=0
-    '';
-  };
 }

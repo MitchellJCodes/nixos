@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.ghostty = {pgks, ...}: {
+  den.aspects.ghostty.homeManager = {pgks, ...}: {
     programs.ghostty = {
       enable = true;
 

@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.nixos.laptop-nvidia = {
+  den.aspects.laptop-nvidia.nixos = {
     config,
     pkgs,
     ...

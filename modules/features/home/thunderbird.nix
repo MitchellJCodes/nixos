@@ -1,11 +1,16 @@
 {...}: {
-  flake.modules.homeManager.thunderbird = {...}: {
+  den.aspects.thunderbird.homeManager = {...}: {
     programs.thunderbird = {
       enable = true;
 
       policies = {
         DisableTelemetry = true;
-
+        Preferences = {
+          "mail.shell.checkDefaultClient" = {
+            Value = false;
+            Status = "locked";
+          };
+        };
         ExtensionSettings = builtins.listToAttrs [
           {
             name = "uBird@celenity.dev";

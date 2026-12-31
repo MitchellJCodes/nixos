@@ -1,5 +1,5 @@
 {...}: {
-  flake.modules.homeManager.cursor = {pkgs, ...}: {
+  den.aspects.cursor.homeManager = {pkgs, ...}: {
     home.pointerCursor = {
       enable = true;
       name = "Bibata-Modern-Classic";
